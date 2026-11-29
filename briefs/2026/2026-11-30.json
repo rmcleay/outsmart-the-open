@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "status": "published",
+  "published_at": "2026-11-30T08:18:31+11:00",
+  "session_covered": "Shortened post-Thanksgiving US session of Friday 27 November",
+  "intro": "Covers Friday 27 November's shortened post-Thanksgiving US session (US markets were closed Thursday). Issued at 08:20 after a delay while figures were verified; US closes are from Yahoo Finance, Investing.com/Reuters and Trading Economics.",
+  "scoreboard": [
+    {
+      "key": "sp500",
+      "name": "S&P 500",
+      "value": 7297.49,
+      "unit": "pts",
+      "change": 1.6,
+      "change_unit": "%"
+    },
+    {
+      "key": "nasdaq",
+      "name": "NASDAQ Composite",
+      "value": 24129.5,
+      "unit": "pts",
+      "change": 2.31,
+      "change_unit": "%"
+    },
+    {
+      "key": "dow",
+      "name": "Dow Jones Industrial Average",
+      "value": 50774.94,
+      "unit": "pts",
+      "change": 1.18,
+      "change_unit": "%"
+    },
+    {
+      "key": "vix",
+      "name": "VIX",
+      "value": 23.81,
+      "unit": "pts",
+      "change": -11.16,
+      "change_unit": "%"
+    },
+    {
+      "key": "us10y",
+      "name": "US 10-year Treasury yield",
+      "value": 4.94,
+      "unit": "%",
+      "change": 8.8,
+      "change_unit": "bp"
+    },
+    {
+      "key": "audusd",
+      "name": "AUD/USD",
+      "value": 0.6649,
+      "unit": "US$",
+      "change": 0.2,
+      "change_unit": "%"
+    },
+    {
+      "key": "brent",
+      "name": "Brent crude",
+      "value": 94.0,
+      "unit": "US$/bbl",
+      "change": -2.0,
+      "change_unit": "%"
+    },
+    {
+      "key": "gold",
+      "name": "Spot gold",
+      "value": 3644.05,
+      "unit": "US$/oz",
+      "change": 2.16,
+      "change_unit": "%"
+    },
+    {
+      "key": "iron_ore",
+      "name": "Iron ore (62% Fe, CFR China)",
+      "value": 90.69,
+      "unit": "US$/t",
+      "change": 0.06,
+      "change_unit": "%"
+    }
+  ],
+  "footnotes": [
+    "Brent: level confirmed by FNArena and Trading Economics (US$94.00); change is -1.99% (FNArena) vs -2.48% (Trading Economics), shown as -2.0%. An Investing.com print of US$90.76 was internally inconsistent and discarded.",
+    "US 10-year: level 4.93-4.94% across sources; change +8.6-8.8bp (Reuters/Yahoo) vs +6.7bp (Trading Economics).",
+    "Gold, iron ore and AUD/USD are Trading Economics CFD-based reference prices; gold futures were higher (about US$3,668/oz)."
+  ],
+  "setup": {
+    "spi_level": 8884,
+    "spi_change_pct": 0.46,
+    "implied_open": 8874.2,
+    "implied_open_points": 40.6,
+    "implied_open_pct": 0.46,
+    "prior_close": 8833.6,
+    "prior_close_change_pct": 0.8,
+    "approximate": false,
+    "summary": "SPI 200 futures (Dec contract) are at 8,884, up 41 points (+0.46%), per FNArena and TradingView. Applied to Friday's ASX 200 close of 8,833.60 (+0.80%), that implies an open about 40.6 points (+0.46%) higher, near 8,874."
+  },
+  "local_events": [
+    "Q3 business inventories",
+    "Q3 company profits",
+    "October household spending",
+    "October private sector credit",
+    "NZ ANZ business confidence"
+  ],
+  "what_moved": "Wall Street rebounded sharply in a half-day session as the AI trade recovered from a volatile week, with chipmakers leading (chip index about +4.7%) and the Nasdaq outperforming. The S&P 500 gained about 5.6% on the week, its biggest weekly rise since April 2025, though it is still on track for its worst November since 2008. Banks rose about 1.6%; healthcare lagged (Vertex -5.2%). Treasury yields rose, and markets almost fully price a Fed hike in December.",
+  "news": [
+    {
+      "headline": "Wall St surges as AI trade rebounds",
+      "summary": "Chipmakers and AI-linked megacaps led the post-Thanksgiving session; the S&P 500 remains about 7% below its early-October record and the Nasdaq about 13% below.",
+      "source": "Reuters via Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
+    },
+    {
+      "headline": "Fed hike priced for December",
+      "summary": "Upgraded Q3 GDP and hotter October inflation have markets almost fully pricing a hike at the 8-9 December FOMC; Friday's US payrolls report is the next test.",
+      "source": "Reuters via Investing.com",
+      "url": "https://www.investing.com/news/economy-news/volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests-5054510"
+    },
+    {
+      "headline": "ASX 200 closes up 0.80%",
+      "summary": "Gold, IT and materials led Friday's gain to 8,833.60.",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-080-5052929"
+    },
+    {
+      "headline": "Oil falls as OPEC+ reportedly holds quotas",
+      "summary": "Brent fell to about US$94/bbl; OPEC+ was reported to have agreed in principle to leave Q1 2027 quotas unchanged.",
+      "source": "FNArena",
+      "url": "https://fnarena.com/"
+    },
+    {
+      "headline": "RBA and Fed both decide next week",
+      "summary": "The RBA meets Tuesday 8 December and the FOMC on 8-9 December.",
+      "source": "FNArena",
+      "url": "https://fnarena.com/2026/11/27/next-week-at-a-glance-30-nov-4-dec-2026/"
+    }
+  ],
+  "coming_up": "US nonfarm payrolls, Friday 4 December (consensus +90k, unemployment 4.1%). RBA decision Tuesday 8 December; FOMC decision 9 December (US time)."
+}

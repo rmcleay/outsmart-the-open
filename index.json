@@ -1,12 +1,31 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T07:25:00+11:00",
+  "updated_at": "2026-11-30T08:18:31+11:00",
   "briefs": [
     {
       "date": "2026-11-30",
-      "status": "delayed",
-      "delayed_reason": "Friday's post-Thanksgiving US close and SPI 200 futures could not be confirmed by a second independent source (FNArena report not yet available; only CFD-based quotes found).",
-      "retry_at": "2026-11-30T08:15:00+11:00"
+      "status": "published",
+      "published_at": "2026-11-30T08:18:31+11:00",
+      "implied_open_pct": 0.46,
+      "implied_open_points": 40.6,
+      "scoreboard": {
+        "sp500": 7297.49,
+        "nasdaq": 24129.5,
+        "dow": 50774.94,
+        "vix": 23.81,
+        "us10y": 4.94,
+        "audusd": 0.6649,
+        "brent": 94.0,
+        "gold": 3644.05,
+        "iron_ore": 90.69
+      },
+      "headlines": [
+        "Wall St surges as AI trade rebounds",
+        "Fed hike priced for December",
+        "ASX 200 closes up 0.80%",
+        "Oil falls as OPEC+ reportedly holds quotas",
+        "RBA and Fed both decide next week"
+      ]
     },
     {
       "date": "2026-11-27",
