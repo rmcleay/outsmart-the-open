@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "status": "published",
+  "published_at": "2026-12-01T08:17:46+11:00",
+  "session_covered": "US session of Monday 30 November 2026",
+  "intro": "Covers the US session of Monday 30 November. This is the 08:15 retry; SPI futures, the VIX, the 10-year yield and gold could not be verified and are shown as \"not available\".",
+  "scoreboard": [
+    {
+      "key": "sp500",
+      "name": "S&P 500",
+      "value": 7344.73,
+      "unit": "pts",
+      "change": 0.65,
+      "change_unit": "%"
+    },
+    {
+      "key": "nasdaq",
+      "name": "NASDAQ Composite",
+      "value": 24479.21,
+      "unit": "pts",
+      "change": 1.45,
+      "change_unit": "%"
+    },
+    {
+      "key": "dow",
+      "name": "Dow Jones Industrial Average",
+      "value": 50823.73,
+      "unit": "pts",
+      "change": 0.1,
+      "change_unit": "%"
+    },
+    {
+      "key": "vix",
+      "name": "VIX",
+      "value": null,
+      "unit": "pts",
+      "change": null,
+      "change_unit": "%"
+    },
+    {
+      "key": "us10y",
+      "name": "US 10-year Treasury yield",
+      "value": null,
+      "unit": "%",
+      "change": null,
+      "change_unit": "bp"
+    },
+    {
+      "key": "audusd",
+      "name": "AUD/USD",
+      "value": 0.6611,
+      "unit": "US$",
+      "change": -0.56,
+      "change_unit": "%"
+    },
+    {
+      "key": "brent",
+      "name": "Brent crude",
+      "value": 90.82,
+      "unit": "US$/bbl",
+      "change": 0.78,
+      "change_unit": "%"
+    },
+    {
+      "key": "gold",
+      "name": "Spot gold",
+      "value": null,
+      "unit": "US$/oz",
+      "change": null,
+      "change_unit": "%"
+    },
+    {
+      "key": "iron_ore",
+      "name": "Iron ore (62% Fe, CFR China)",
+      "value": 90.71,
+      "unit": "US$/t",
+      "change": 0.02,
+      "change_unit": "%"
+    }
+  ],
+  "footnotes": [
+    "US index closes per CNBC. VIX (sources showed only pre-open and intraday prints), the 10-year yield (last confirmed 4.93% at Friday's close) and gold (Trading Economics table and summary text conflict) could not be verified. AUD/USD, Brent and iron ore are single-source Trading Economics CFD-based reference prices."
+  ],
+  "setup": {
+    "spi_level": null,
+    "spi_change_pct": null,
+    "implied_open": null,
+    "implied_open_points": null,
+    "implied_open_pct": null,
+    "prior_close": 8929.0,
+    "prior_close_change_pct": 1.08,
+    "approximate": true,
+    "summary": "SPI 200 futures: not available. The two live quote pages showed no timestamp and disagreed on direction (+0.61% vs -0.31%), so no implied open is given. The ASX 200 closed Monday at about 8,929 (+95.4 pts, +1.08%), a two-week high, per Trading Economics (a CFD-based reference; its page also shows 8,910, so treat as approximate), after Friday's 8,833.6."
+  },
+  "local_events": [
+    "RBA Governor Michele Bullock speaks at an annual business dinner (time not stated). No scheduled Australian data release confirmed for today."
+  ],
+  "what_moved": "A technology and AI rebound led Wall Street higher: Nasdaq +1.45%, with chip stocks leading (one report had the Philadelphia semiconductor index up 3.6%, Broadcom up over 5%) and Alphabet rebounding. Despite the gain, November finished lower: Nasdaq -3.8%, S&P 500 -3.1%, Dow -1.8%. S&P 500 sector percentages were not available.",
+  "news": [
+    {
+      "headline": "Tech rebound extends.",
+      "summary": "AI-linked stocks continued to recover from the recent selloff, with the Nasdaq up 1.45%.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+    },
+    {
+      "headline": "November ends with losses.",
+      "summary": "The Nasdaq fell 3.8% in November, the S&P 500 3.1% and the Dow 1.8%, despite last week's strong rebound.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+    },
+    {
+      "headline": "ASX 200 at two-week high.",
+      "summary": "The index closed Monday up about 1.1%.",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/australia/stock-market"
+    },
+    {
+      "headline": "Australian dollar weakens.",
+      "summary": "AUD/USD fell 0.56% to US$0.6611, its weakest since December 2025 and down 5.5% over the month.",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/australia/currency"
+    },
+    {
+      "headline": "RBA in focus.",
+      "summary": "Governor Bullock speaks today; markets price about a 97% chance of a hold at the 8 December meeting.",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/australia/currency"
+    },
+    {
+      "headline": "Oil steadies after a weak month.",
+      "summary": "Brent is near US$90.8/bbl, down about 13% over the month; the outcome of the OPEC+ meeting on 29 November was not verified.",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+    }
+  ],
+  "coming_up": "RBA policy decision on 8 December (a hold is priced at about 97%). Australian Q3 GDP is due later this week; the exact date was not verified."
+}
