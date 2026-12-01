@@ -1,12 +1,33 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T07:20:00+11:00",
+  "updated_at": "2026-12-02T08:18:16+11:00",
   "briefs": [
     {
       "date": "2026-12-02",
-      "status": "delayed",
-      "delayed_reason": "The US session had not yet closed at 07:16 Sydney (about 3:16pm ET) and SPI 200 futures sources disagreed on direction (-0.10% vs +0.85%).",
-      "retry_at": "2026-12-02T08:15:00+11:00"
+      "status": "published",
+      "published_at": "2026-12-02T08:18:16+11:00",
+      "implied_open_pct": null,
+      "implied_open_points": null,
+      "scoreboard": {
+        "sp500": 7404.2,
+        "nasdaq": 24800.05,
+        "dow": 50935.33,
+        "vix": 19.15,
+        "us10y": 5.05,
+        "audusd": 0.6625,
+        "brent": 94.56,
+        "gold": 3607,
+        "iron_ore": 91.28
+      },
+      "headlines": [
+        "Chipmakers lift US stocks.",
+        "US 10-year yield tops 5%.",
+        "Fed hike expected next week.",
+        "Brent rebounds.",
+        "Nvidia credit rating on watch.",
+        "RBA seen on hold.",
+        "Europe closes firmly higher."
+      ]
     },
     {
       "date": "2026-12-01",

@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "status": "published",
+  "published_at": "2026-12-02T08:18:16+11:00",
+  "session_covered": "US and European sessions of Tuesday 1 December",
+  "intro": "Covers the US and European sessions of Tuesday 1 December. This is the 08:15 retry: SPI 200 futures sources disagreed on direction, so the futures change and implied open are shown as \"not available\", and most overseas figures come from CFD-based reference quotes rather than official exchange closes (see footnotes).",
+  "scoreboard": [
+    {
+      "key": "sp500",
+      "name": "S&P 500",
+      "value": 7404.2,
+      "unit": "pts",
+      "change": 0.81,
+      "change_unit": "%"
+    },
+    {
+      "key": "nasdaq",
+      "name": "NASDAQ Composite",
+      "value": 24800.05,
+      "unit": "pts",
+      "change": 1.31,
+      "change_unit": "%"
+    },
+    {
+      "key": "dow",
+      "name": "Dow Jones Industrial Average",
+      "value": 50935.33,
+      "unit": "pts",
+      "change": 0.22,
+      "change_unit": "%"
+    },
+    {
+      "key": "vix",
+      "name": "VIX",
+      "value": 19.15,
+      "unit": "pts",
+      "change": -12.78,
+      "change_unit": "%"
+    },
+    {
+      "key": "us10y",
+      "name": "US 10-year Treasury yield",
+      "value": 5.05,
+      "unit": "%",
+      "change": 13,
+      "change_unit": "bp"
+    },
+    {
+      "key": "audusd",
+      "name": "AUD/USD",
+      "value": 0.6625,
+      "unit": "US$",
+      "change": 0.21,
+      "change_unit": "%"
+    },
+    {
+      "key": "brent",
+      "name": "Brent crude",
+      "value": 94.56,
+      "unit": "US$/bbl",
+      "change": 4.55,
+      "change_unit": "%"
+    },
+    {
+      "key": "gold",
+      "name": "Spot gold",
+      "value": 3607,
+      "unit": "US$/oz",
+      "change": -0.5,
+      "change_unit": "%"
+    },
+    {
+      "key": "iron_ore",
+      "name": "Iron ore (62% Fe, CFR China)",
+      "value": 91.28,
+      "unit": "US$/t",
+      "change": 0.63,
+      "change_unit": "%"
+    }
+  ],
+  "footnotes": [
+    "US index levels per Yahoo Finance (S&P 500 7,404.20; Trading Economics' CFD quote showed about 7,405, +0.79%); they could not be checked against an AP or CNBC final close. VIX per Yahoo Finance (previous close 21.96; FNArena's Monday figure was 21.55). US 10-year per Yahoo Finance (5.05%, +13 bp from 4.92%); Trading Economics showed 5.07%, about +11 bp. Gold is Trading Economics' spot CFD (-0.46% to -0.55% across its pages; Yahoo's futures contract fell 0.82%). AUD/USD, Brent and iron ore are Trading Economics CFD-based reference prices; FNArena's Monday Brent commentary conflicted with its own table."
+  ],
+  "setup": {
+    "spi_level": 9021,
+    "spi_change_pct": null,
+    "implied_open": null,
+    "implied_open_points": null,
+    "implied_open_pct": null,
+    "prior_close": 9003,
+    "prior_close_change_pct": 0.83,
+    "approximate": true,
+    "summary": "SPI 200 futures change and implied open: not available. The December contract was quoted at about 9,018-9,024, but TradingView showed -0.10% while Investing.com showed +0.85% (against a prior close of 8,941.5), and the two could not be reconciled. The ASX 200 closed Tuesday at about 9,003 (+74 pts, +0.83%), a Trading Economics CFD-based figure, after Monday's 8,929."
+  },
+  "local_events": [
+    "No Australian data release or notable earnings could be confirmed for today. The timing of Q3 GDP was unresolved across sources (one said later this week); the RBA decision is on 8 December, with a hold about 98% priced."
+  ],
+  "what_moved": "Chip and AI-infrastructure stocks led Wall Street higher, helped by reports that the US government is considering a stake in Nvidia (Broadcom, AMD and Micron rose roughly 5-8%), while Microsoft and Walmart each fell about 2%. Strong job openings and manufacturing data pushed the US 10-year yield above 5% and Brent up about 4.5%, and the VIX fell sharply. In Europe the FTSE 100 gained about 0.8% and the DAX about 0.9%. S&P 500 sector percentages were not available.",
+  "news": [
+    {
+      "headline": "Chipmakers lift US stocks.",
+      "summary": "AI-infrastructure names rallied on reports the US government is weighing a stake in Nvidia, with Nvidia up about 2-3%.",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/united-states/stock-market/news/606035"
+    },
+    {
+      "headline": "US 10-year yield tops 5%.",
+      "summary": "Job openings reached a two-year high and ISM manufacturing showed strong activity and high prices, lifting long-term yields further.",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    {
+      "headline": "Fed hike expected next week.",
+      "summary": "A 25 bp rise at the 8-9 December meeting is about 94% priced, and November payrolls are due Friday.",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    {
+      "headline": "Brent rebounds.",
+      "summary": "Crude rose about 4.5% to around US$94.5/bbl, recovering from a three-month low of about US$89 on 23 November.",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+    },
+    {
+      "headline": "Nvidia credit rating on watch.",
+      "summary": "S&P Global placed Nvidia's rating on watch for a downgrade, according to FNArena's Monday report.",
+      "source": "FNArena",
+      "url": "https://fnarena.com/2026/12/01/the-overnight-report-rallying-into-month-end/"
+    },
+    {
+      "headline": "RBA seen on hold.",
+      "summary": "Markets price about a 98% chance the RBA holds on 8 December.",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/australia/currency"
+    },
+    {
+      "headline": "Europe closes firmly higher.",
+      "summary": "The FTSE 100 rose 0.84%, the DAX 0.86% and the CAC 40 0.77%.",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/united-states/stock-market/news/606035"
+    }
+  ],
+  "coming_up": "US November non-farm payrolls are due Friday 4 December (consensus about 90,000, unemployment about 4.1%). The RBA decision follows on 8 December, with the Fed meeting on 8-9 December."
+}
