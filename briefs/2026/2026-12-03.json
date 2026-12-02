@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "status": "published",
+  "published_at": "2026-12-03T08:30:00+11:00",
+  "session_covered": "US session of Wednesday 2 December 2026",
+  "intro": "Covers the US session of Wednesday 2 December (closes per Yahoo Finance). This is the 08:15 retry; the SPI 200 overnight move and today's Australian data calendar could not be verified and are marked \"not available\".",
+  "scoreboard": [
+    {
+      "key": "sp500",
+      "name": "S&P 500",
+      "value": 7401.26,
+      "unit": "pts",
+      "change": -0.04,
+      "change_unit": "%"
+    },
+    {
+      "key": "nasdaq",
+      "name": "NASDAQ Composite",
+      "value": 24689.01,
+      "unit": "pts",
+      "change": -0.45,
+      "change_unit": "%"
+    },
+    {
+      "key": "dow",
+      "name": "Dow Jones Industrial Average",
+      "value": 51257.32,
+      "unit": "pts",
+      "change": 0.63,
+      "change_unit": "%"
+    },
+    {
+      "key": "vix",
+      "name": "VIX",
+      "value": 18.36,
+      "unit": "pts",
+      "change": -4.68,
+      "change_unit": "%"
+    },
+    {
+      "key": "us10y",
+      "name": "US 10-year Treasury yield",
+      "value": 5.08,
+      "unit": "%",
+      "change": 2,
+      "change_unit": "bp"
+    },
+    {
+      "key": "audusd",
+      "name": "AUD/USD",
+      "value": 0.6642,
+      "unit": "US$",
+      "change": 0.28,
+      "change_unit": "%"
+    },
+    {
+      "key": "brent",
+      "name": "Brent crude",
+      "value": 95.7,
+      "unit": "US$/bbl",
+      "change": 0.94,
+      "change_unit": "%"
+    },
+    {
+      "key": "gold",
+      "name": "Spot gold",
+      "value": 3660.41,
+      "unit": "US$/oz",
+      "change": 1.46,
+      "change_unit": "%"
+    },
+    {
+      "key": "iron_ore",
+      "name": "Iron ore (62% Fe, CFR China)",
+      "value": 91.95,
+      "unit": "US$/t",
+      "change": 0.73,
+      "change_unit": "%"
+    }
+  ],
+  "footnotes": [
+    "US index and VIX figures are Yahoo Finance closes (Trading Economics text described the Nasdaq as down about 0.6%).",
+    "10-year yield: Yahoo 5.08% (+2bp) vs Trading Economics 5.087% (+1.3bp).",
+    "Brent, gold, AUD/USD and iron ore are Trading Economics CFD/indicative prices; Brent and gold varied slightly between widgets on the same page."
+  ],
+  "setup": {
+    "spi_level": null,
+    "spi_change_pct": null,
+    "implied_open": null,
+    "implied_open_points": null,
+    "implied_open_pct": null,
+    "prior_close": 9066,
+    "prior_close_change_pct": 0.75,
+    "approximate": true,
+    "summary": "SPI 200 futures: not available. TradingView (9,164, +0.77%) and Investing.com (Dec contract 9,169.5, +1.69%) both point higher but disagree on the size of the move, neither carries a timestamp, and the +0.77% matches the ASX 200's day-session gain, so it is probably not the overnight move. FNArena's 3 December wrap was not yet published. No implied open is given. The ASX 200 closed Wednesday around 9,066, up about 68 points (+0.75%), its fifth straight gain and a two-week high (Trading Economics news text; its index table showed a conflicting level)."
+  },
+  "local_events": [
+    "Not available. FNArena's calendar is members-only; check the ABS and RBA calendars."
+  ],
+  "what_moved": "US stocks were mixed: the Dow rose 0.63% in a rotation out of chipmakers into financials and pharmaceuticals, while the Nasdaq fell 0.45% after Nvidia's CEO acknowledged some AI chips were diverted into China. The 10-year yield held above 5% with markets pricing a 25bp Fed hike next week. Gold rose 1.5% and Brent gained about 1%. Sector percentages were not available.",
+  "news": [
+    {
+      "headline": "Chip stocks fall on Nvidia China comments",
+      "summary": "Chipmakers weighed on the Nasdaq while financials and pharmaceuticals lifted the Dow.",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/united-states/stock-market/news/606421"
+    },
+    {
+      "headline": "US 10-year yield holds above 5%",
+      "summary": "The yield sits near a two-week high, with markets pricing a 25bp Fed hike next week.",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield/news/606320"
+    },
+    {
+      "headline": "Brent hovers near US$95",
+      "summary": "US crude stocks rose 3.3m barrels, and Senate Democrats proposed limiting funding for offensive Iran operations.",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/brent-crude-oil/news/606420"
+    },
+    {
+      "headline": "Gold recovers as the dollar sits near a 21-month high",
+      "summary": "Rate-hike pricing remains the backdrop.",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/gold/news/606332"
+    },
+    {
+      "headline": "Australian Q3 GDP misses",
+      "summary": "Growth of 0.3% q/q was below forecast; the RBA is expected to hold at 4.85% next week.",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/australia/currency/news/606098"
+    },
+    {
+      "headline": "ASX 200 closes at a two-week high",
+      "summary": "A fifth straight gain, helped by Santos.",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/australia/stock-market/news/606161"
+    }
+  ],
+  "coming_up": "A Fed decision and an RBA decision are expected next week (exact dates not verified in this run)."
+}

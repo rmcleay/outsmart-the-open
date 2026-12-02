@@ -1,12 +1,32 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T07:20:00+11:00",
+  "updated_at": "2026-12-03T08:30:00+11:00",
   "briefs": [
     {
       "date": "2026-12-03",
-      "status": "delayed",
-      "delayed_reason": "US cash session had not yet closed at 07:16 Sydney (about 15:16 ET), so overnight closes and VIX could not be verified.",
-      "retry_at": "2026-12-03T08:15:00+11:00"
+      "status": "published",
+      "published_at": "2026-12-03T08:30:00+11:00",
+      "implied_open_pct": null,
+      "implied_open_points": null,
+      "scoreboard": {
+        "sp500": 7401.26,
+        "nasdaq": 24689.01,
+        "dow": 51257.32,
+        "vix": 18.36,
+        "us10y": 5.08,
+        "audusd": 0.6642,
+        "brent": 95.7,
+        "gold": 3660.41,
+        "iron_ore": 91.95
+      },
+      "headlines": [
+        "Chip stocks fall on Nvidia China comments",
+        "US 10-year yield holds above 5%",
+        "Brent hovers near US$95",
+        "Gold recovers as the dollar sits near a 21-month high",
+        "Australian Q3 GDP misses",
+        "ASX 200 closes at a two-week high"
+      ]
     },
     {
       "date": "2026-12-02",
