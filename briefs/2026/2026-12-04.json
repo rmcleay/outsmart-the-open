@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "status": "published",
+  "published_at": "2026-12-04T08:20:00+11:00",
+  "session_covered": "US session of Thursday 3 December 2026",
+  "intro": "Covers the US session of Thursday 3 December (closed about 08:00 Sydney); the brief was delayed from 07:15 for that reason. Several figures are single-source or reconciled between sources, as footnoted.",
+  "scoreboard": [
+    {
+      "key": "sp500",
+      "name": "S&P 500",
+      "value": 7405.98,
+      "unit": "pts",
+      "change": 0.06,
+      "change_unit": "%"
+    },
+    {
+      "key": "nasdaq",
+      "name": "NASDAQ Composite",
+      "value": 24773.02,
+      "unit": "pts",
+      "change": 0.34,
+      "change_unit": "%"
+    },
+    {
+      "key": "dow",
+      "name": "Dow Jones Industrial Average",
+      "value": 51156.87,
+      "unit": "pts",
+      "change": -0.2,
+      "change_unit": "%"
+    },
+    {
+      "key": "vix",
+      "name": "VIX",
+      "value": 18.36,
+      "unit": "pts",
+      "change": -0.11,
+      "change_unit": "%"
+    },
+    {
+      "key": "us10y",
+      "name": "US 10-year Treasury yield",
+      "value": 5.08,
+      "unit": "%",
+      "change": 0,
+      "change_unit": "bp"
+    },
+    {
+      "key": "audusd",
+      "name": "AUD/USD",
+      "value": 0.6626,
+      "unit": "US$",
+      "change": -0.24,
+      "change_unit": "%"
+    },
+    {
+      "key": "brent",
+      "name": "Brent crude",
+      "value": 92.79,
+      "unit": "US$/bbl",
+      "change": -2.67,
+      "change_unit": "%"
+    },
+    {
+      "key": "gold",
+      "name": "Spot gold",
+      "value": 3738.59,
+      "unit": "US$/oz",
+      "change": 2.13,
+      "change_unit": "%"
+    },
+    {
+      "key": "iron_ore",
+      "name": "Iron ore (62% Fe, CFR China)",
+      "value": 92.58,
+      "unit": "US$/t",
+      "change": 0.69,
+      "change_unit": "%"
+    }
+  ],
+  "footnotes": [
+    "US indices and VIX from Yahoo Finance; Trading Economics showed the S&P 500 at 7,406.99 (-0.07%) and VIX 18.46 (+0.35%), differences treated as immaterial.",
+    "10-year yield per Yahoo (^TNX); Trading Economics showed 5.09%, +2.7 bp.",
+    "AUD/USD, Brent, gold and iron ore are Trading Economics CFD-based reference prices; gold futures were +2.36%."
+  ],
+  "setup": {
+    "spi_level": 9160.5,
+    "spi_change_pct": -0.1,
+    "implied_open": 9113,
+    "implied_open_points": -9.1,
+    "implied_open_pct": -0.1,
+    "prior_close": 9122,
+    "prior_close_change_pct": 0.6,
+    "approximate": true,
+    "summary": "SPI 200 futures (December contract) closed the overnight session at about 9,160.5, down 9.0 points (-0.10%) from 9,169.5, implying an ASX 200 open about 9 points (-0.10%) lower, near 9,113. This is approximate: the level is single-source (Investing.com); TradingView shows a stale 9,154 with no trades, consistent in direction. FNArena's +0.70% SPI figure refers to Wednesday's session. Prior ASX 200 close: 9,122, +56 points (+0.6%), a sixth straight gain and a three-week high."
+  },
+  "local_events": [
+    "Not available (the FNArena calendar for 4 December is members-only and no other source could be verified)."
+  ],
+  "what_moved": "US indices were mixed after a volatile session. Concerns about encryption and AI-related security risks hit financials (American Express -2.3%, Bank of America -2.1%, JPMorgan -1.3%), while cybersecurity and chip names rallied (Palo Alto +14.2%, Cisco +7.5%, AMD +7.1%). Large-cap tech platforms lagged (Meta -2.9%, Microsoft -2.0%, Amazon -1.4%). S&P 500 sector percentages were not available. Brent fell about 2.7% and gold rose more than 2%.",
+  "news": [
+    {
+      "headline": "US stocks mixed as cybersecurity fears hit financials",
+      "summary": "The Dow fell about 100 points while the Nasdaq 100 rose about 0.9%.",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/united-states/stock-market/news/606823"
+    },
+    {
+      "headline": "ASX 200 finishes at a three-week high",
+      "summary": "The index rose 0.6% to 9,122, with the major banks up 1.5-3.1% and the big miners up 1-3%.",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/australia/stock-market/news/606557"
+    },
+    {
+      "headline": "Fed hike expected next week",
+      "summary": "Oxford Economics expects a 25bp Fed rise on 9 December; US ADP private payrolls rose 76k in November.",
+      "source": "FNArena",
+      "url": "https://fnarena.com/2026/12/03/the-overnight-report-buffett-gone-dow-up-seven/"
+    },
+    {
+      "headline": "RBA seen on hold; Australian GDP firm",
+      "summary": "Q3 GDP rose 0.3% q/q and 1.9% y/y; CBA expects the RBA to hold at 4.85% next week.",
+      "source": "FNArena",
+      "url": "https://fnarena.com/2026/12/03/the-overnight-report-buffett-gone-dow-up-seven/"
+    },
+    {
+      "headline": "Gold jumps above US$3,700",
+      "summary": "Spot gold rose about 2% on Thursday.",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
+      "headline": "Hormuz tanker blasts reported",
+      "summary": "Iranian state radio reported explosions on two tankers in the Strait of Hormuz.",
+      "source": "FNArena",
+      "url": "https://fnarena.com/2026/12/03/the-overnight-report-buffett-gone-dow-up-seven/"
+    }
+  ],
+  "coming_up": "Fed decision around 9 December (a 25bp hike is expected by Oxford Economics) and the RBA decision next week (hold expected by CBA); the exact RBA date was not verified."
+}

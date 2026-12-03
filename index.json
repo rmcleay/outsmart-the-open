@@ -1,12 +1,32 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T07:20:00+11:00",
+  "updated_at": "2026-12-04T08:20:00+11:00",
   "briefs": [
     {
       "date": "2026-12-04",
-      "status": "delayed",
-      "delayed_reason": "The US session had not closed at 07:16 Sydney (VIX still trading), so overnight closes could not be verified yet.",
-      "retry_at": "2026-12-04T08:15:00+11:00"
+      "status": "published",
+      "published_at": "2026-12-04T08:20:00+11:00",
+      "implied_open_pct": -0.1,
+      "implied_open_points": -9.1,
+      "scoreboard": {
+        "sp500": 7405.98,
+        "nasdaq": 24773.02,
+        "dow": 51156.87,
+        "vix": 18.36,
+        "us10y": 5.08,
+        "audusd": 0.6626,
+        "brent": 92.79,
+        "gold": 3738.59,
+        "iron_ore": 92.58
+      },
+      "headlines": [
+        "US stocks mixed as cybersecurity fears hit financials",
+        "ASX 200 finishes at a three-week high",
+        "Fed hike expected next week",
+        "RBA seen on hold; Australian GDP firm",
+        "Gold jumps above US$3,700",
+        "Hormuz tanker blasts reported"
+      ]
     },
     {
       "date": "2026-12-03",
