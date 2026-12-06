@@ -1,12 +1,32 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T07:30:00+11:00",
+  "updated_at": "2026-12-07T08:17:01+11:00",
   "briefs": [
     {
       "date": "2026-12-07",
-      "status": "delayed",
-      "delayed_reason": "SPI 200 futures direction after Friday's US sell-off could not be verified; available sources only show Friday's ASX day-session close.",
-      "retry_at": "2026-12-07T08:15:00+11:00"
+      "status": "published",
+      "published_at": "2026-12-07T08:17:01+11:00",
+      "implied_open_pct": 0.25,
+      "implied_open_points": 22.9,
+      "scoreboard": {
+        "sp500": 7297.07,
+        "nasdaq": 24186.78,
+        "dow": 50760.79,
+        "vix": 21.67,
+        "us10y": 5.02,
+        "audusd": 0.6584,
+        "brent": 91.63,
+        "gold": 3790,
+        "iron_ore": 90.9
+      },
+      "headlines": [
+        "US economy unexpectedly sheds jobs",
+        "AI and chip stocks sell off",
+        "RBA decision due Tuesday",
+        "Rate decisions across the week",
+        "Oil slips on inventory build",
+        "ASX 200 eyes an eighth straight gain"
+      ]
     },
     {
       "date": "2026-12-04",

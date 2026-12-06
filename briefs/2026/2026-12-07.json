@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-07",
+  "status": "published",
+  "published_at": "2026-12-07T08:17:01+11:00",
+  "session_covered": "US and European sessions of Friday 4 December",
+  "intro": "Covers the US and European sessions of Friday 4 December. Published at the 08:15 retry; the ASX futures reading is up despite the risk-off US tone, and was confirmed by three sources (see section 2).",
+  "scoreboard": [
+    {
+      "key": "sp500",
+      "name": "S&P 500",
+      "value": 7297.07,
+      "unit": "pts",
+      "change": -1.47,
+      "change_unit": "%"
+    },
+    {
+      "key": "nasdaq",
+      "name": "NASDAQ Composite",
+      "value": 24186.78,
+      "unit": "pts",
+      "change": -2.37,
+      "change_unit": "%"
+    },
+    {
+      "key": "dow",
+      "name": "Dow Jones Industrial Average",
+      "value": 50760.79,
+      "unit": "pts",
+      "change": -0.77,
+      "change_unit": "%"
+    },
+    {
+      "key": "vix",
+      "name": "VIX",
+      "value": 21.67,
+      "unit": "pts",
+      "change": 17.39,
+      "change_unit": "%"
+    },
+    {
+      "key": "us10y",
+      "name": "US 10-year Treasury yield",
+      "value": 5.02,
+      "unit": "%",
+      "change": -7,
+      "change_unit": "bp"
+    },
+    {
+      "key": "audusd",
+      "name": "AUD/USD",
+      "value": 0.6584,
+      "unit": "US$",
+      "change": -0.63,
+      "change_unit": "%"
+    },
+    {
+      "key": "brent",
+      "name": "Brent crude",
+      "value": 91.63,
+      "unit": "US$/bbl",
+      "change": -1.4,
+      "change_unit": "%"
+    },
+    {
+      "key": "gold",
+      "name": "Spot gold",
+      "value": 3790,
+      "unit": "US$/oz",
+      "change": 1.6,
+      "change_unit": "%"
+    },
+    {
+      "key": "iron_ore",
+      "name": "Iron ore (62% Fe, CFR China)",
+      "value": 90.9,
+      "unit": "US$/t",
+      "change": -0.2,
+      "change_unit": "%"
+    }
+  ],
+  "footnotes": [
+    "US 10-year change of -7 bp is from Trading Economics (5.019%, -0.073); another summary says \"nearly 9 bp\".",
+    "Gold is spot per ABC; other sources show US$3,817 (+1.22%) and gold futures US$3,783.3 (+0.3%).",
+    "Brent is front-month futures. Iron ore is the Friday print per ABC; FNArena's weekly table shows an earlier US$92.58/t."
+  ],
+  "setup": {
+    "spi_level": 9209,
+    "spi_change_pct": 0.25,
+    "implied_open": 9184.8,
+    "implied_open_points": 22.9,
+    "implied_open_pct": 0.25,
+    "prior_close": 9161.9,
+    "prior_close_change_pct": 0.45,
+    "approximate": false,
+    "summary": "SPI 200 futures (December contract) are at about 9,209, up roughly 0.25-0.3%, per TradingView, ABC and Motley Fool (which cites +23 points, +0.25%). That implies an ASX 200 open about 23 points (+0.25%) higher, near 9,185, after Friday's ASX 200 close of 9,161.9 (+0.45%, its seventh straight gain). The positive reading sits oddly with the sharp US sell-off; the futures were checked against all three sources, which agree, but the direction should be treated with some caution. ABC lists Friday's ASX 200 close as 9,126 (+0.4%); the 9,161.9 figure is used here as it matches Trading Economics and FNArena."
+  },
+  "local_events": [
+    "ANZ/Indeed job ads (November)",
+    "Metcash half-year results",
+    "Eurozone Q3 GDP",
+    "RBA decision is tomorrow (Tuesday 8 December), with a hold expected from the 4.85% cash rate"
+  ],
+  "what_moved": "Wall Street fell on an AI and chip sell-off combined with a surprise loss of US jobs in November. Technology was the worst S&P 500 sector (-3.84%) and communication services fell 1.32%, while health care (+1.57%) and real estate (+0.97%) led. The Philadelphia semiconductor index fell about 6.4%, Nvidia fell almost 8%, and a report that OpenAI is about 20% behind internal Q4 revenue targets added to the pressure. Treasury yields eased on the weak jobs data and oil fell.",
+  "news": [
+    {
+      "headline": "US economy unexpectedly sheds jobs",
+      "summary": "November payrolls fell by 6,000 against an expected gain of 90,000, with 78,000 of downward revisions; unemployment edged down to 4.0%.",
+      "source": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-07/asx-markets-business-live-news/107467882"
+    },
+    {
+      "headline": "AI and chip stocks sell off",
+      "summary": "Chip stocks fell sharply, Nvidia slid almost 8% and Oracle fell about 9.5% to a three-year low, while CoreWeave and Nebius dropped more than 11%.",
+      "source": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-07/asx-markets-business-live-news/107467882"
+    },
+    {
+      "headline": "RBA decision due Tuesday",
+      "summary": "A hold is expected from the 4.85% cash rate after five hikes this year, possibly with a unanimous vote.",
+      "source": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-07/asx-markets-business-live-news/107467882"
+    },
+    {
+      "headline": "Rate decisions across the week",
+      "summary": "The US Fed decides on Wednesday (US time), with RBNZ and the Bank of Canada also expected to raise rates the same day; US November CPI follows on Thursday.",
+      "source": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-07/asx-markets-business-live-news/107467882"
+    },
+    {
+      "headline": "Oil slips on inventory build",
+      "summary": "WTI fell about 1.45% to US$83.15/bbl and Brent about 1.4% to US$91.63/bbl as traders sold after a US inventory build.",
+      "source": "Motley Fool Australia",
+      "url": "https://www.fool.com.au/2026/12/07/5-things-to-watch-on-the-asx-200-on-monday-07-december-2026/"
+    },
+    {
+      "headline": "ASX 200 eyes an eighth straight gain",
+      "summary": "The index rose 3.7% last week and futures point higher, even as Wall Street's tech sell-off and weak US jobs data could pull gold miners and energy producers in different directions.",
+      "source": "Motley Fool Australia",
+      "url": "https://www.fool.com.au/2026/12/07/5-things-to-watch-on-the-asx-200-on-monday-07-december-2026/"
+    }
+  ],
+  "coming_up": "RBA rate decision, Tuesday 8 December. US Fed decision on Wednesday 9 December (US time, early Thursday in Sydney), with US November CPI on Thursday 10 December."
+}
