@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-08T08:15:14+11:00",
+  "briefs": [
+    {
+      "date": "2026-12-08",
+      "status": "delayed",
+      "delayed_reason": "The US equity session was still in regular trading hours (not yet closed) at the time of the initial run.",
+      "retry_at": "2026-12-08T09:00:00+11:00"
+    }
+  ]
+}
