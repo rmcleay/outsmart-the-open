@@ -1,7 +1,13 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T08:17:01+11:00",
+  "updated_at": "2026-12-08T07:17:00+11:00",
   "briefs": [
+    {
+      "date": "2026-12-08",
+      "status": "delayed",
+      "delayed_reason": "The US session had not yet closed at 07:15 Sydney, so overnight closes could not be verified.",
+      "retry_at": "2026-12-08T08:15:00+11:00"
+    },
     {
       "date": "2026-12-07",
       "status": "published",
