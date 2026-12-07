@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "status": "published",
+  "published_at": "2026-12-08T08:18:06+11:00",
+  "session_covered": "US session of Monday 7 December",
+  "intro": "Covers the US session of Monday 7 December (closed 08:00 Sydney). Sent on the 08:15 retry; the SPI futures figure rests on two sources and is approximate, and S&P 500 sector moves are not available.",
+  "scoreboard": [
+    {
+      "key": "sp500",
+      "name": "S&P 500",
+      "value": 7222.54,
+      "unit": "pts",
+      "change": -1.02,
+      "change_unit": "%"
+    },
+    {
+      "key": "nasdaq",
+      "name": "NASDAQ Composite",
+      "value": 23826.04,
+      "unit": "pts",
+      "change": -1.49,
+      "change_unit": "%"
+    },
+    {
+      "key": "dow",
+      "name": "Dow Jones Industrial Average",
+      "value": 50420.61,
+      "unit": "pts",
+      "change": -0.67,
+      "change_unit": "%"
+    },
+    {
+      "key": "vix",
+      "name": "VIX",
+      "value": 23.29,
+      "unit": "pts",
+      "change": 7.48,
+      "change_unit": "%"
+    },
+    {
+      "key": "us10y",
+      "name": "US 10-year Treasury yield",
+      "value": 5.0,
+      "unit": "%",
+      "change": -2,
+      "change_unit": "bp"
+    },
+    {
+      "key": "audusd",
+      "name": "AUD/USD",
+      "value": 0.6582,
+      "unit": "US$",
+      "change": -0.03,
+      "change_unit": "%"
+    },
+    {
+      "key": "brent",
+      "name": "Brent crude",
+      "value": 89.53,
+      "unit": "US$/bbl",
+      "change": -2.22,
+      "change_unit": "%"
+    },
+    {
+      "key": "gold",
+      "name": "Spot gold",
+      "value": 3777.97,
+      "unit": "US$/oz",
+      "change": -0.5,
+      "change_unit": "%"
+    },
+    {
+      "key": "iron_ore",
+      "name": "Iron ore (62% Fe, CFR China)",
+      "value": 91.08,
+      "unit": "US$/t",
+      "change": -1.21,
+      "change_unit": "%"
+    }
+  ],
+  "footnotes": [
+    "Index and VIX closes from Yahoo Finance, with S&P 500 and Dow matching CNBC; yield from Yahoo (5.00%, -2 bp; Trading Economics shows 5.01%). AUD/USD, Brent, spot gold and iron ore are Trading Economics CFD-based reference prices. Gold futures (GC=F) were reported up about 0.5% to US$3,800/oz, which differs in sign from the spot reference price; spot is used here. The 7 December iron ore print is dated on Trading Economics but its text cites 4 December (US$92.20/t); the figure is consistent with that earlier price."
+  ],
+  "setup": {
+    "spi_level": 9206,
+    "spi_change_pct": 0.33,
+    "implied_open": 9172.3,
+    "implied_open_points": 30.2,
+    "implied_open_pct": 0.33,
+    "prior_close": 9142.1,
+    "prior_close_change_pct": -0.22,
+    "approximate": true,
+    "summary": "SPI 200 futures are indicated higher, roughly +0.3% to +0.4% (about 9,206, +0.27% on TradingView; +35 points or +0.4% per the Motley Fool's SPI-based open call). An undated Investing.com snapshot showing -0.30% is a stale prior-session quote and was discounted. Applying +0.27% to +0.4% to the ASX 200's prior close of 9,142.1 points (-0.22% on Monday, ending a seven-session winning run) implies an open about 25-37 points higher; the midpoint is about +30 points (+0.33%), near 9,172. Note that a higher SPI sits oddly against a risk-off US session, so treat the level as approximate."
+  },
+  "local_events": [
+    "RBA cash rate decision at 14:30 AEDT, the final meeting of 2026 (a hold at 4.85% is expected; cash rate futures show about a 97% probability of no change)",
+    "NAB business survey (November)",
+    "Japan Q3 GDP"
+  ],
+  "what_moved": "US stocks fell for a second session, led by technology. Nvidia dropped about 5% in midday trade after it delayed its quarterly filing, citing material weaknesses in internal financial controls, and Tesla fell about 10% after Tesla and SpaceX ended merger talks; Micron and Broadcom also lost ground. The Nasdaq Composite underperformed the S&P 500 and the Dow. Investors are also positioning for the Federal Reserve's year-end decision on Wednesday and US November CPI on Thursday. S&P 500 sector percentages are not available.",
+  "news": [
+    {
+      "headline": "Nvidia delays its quarterly filing.",
+      "summary": "It cited material weaknesses in internal financial controls tied to the conduct of its CEO and a former executive, and the stock fell about 5% in midday trade.",
+      "source": "AP via Korea Times",
+      "url": "https://www.koreatimes.co.kr/world/20261208/market-turmoil-hits-tech-again-as-nasdaq-slides-15-and-tesla-tumbles-10"
+    },
+    {
+      "headline": "Tesla and SpaceX end merger talks.",
+      "summary": "Tesla shares fell roughly 10% on the news.",
+      "source": "AP via Korea Times",
+      "url": "https://www.koreatimes.co.kr/world/20261208/market-turmoil-hits-tech-again-as-nasdaq-slides-15-and-tesla-tumbles-10"
+    },
+    {
+      "headline": "RBA decision today.",
+      "summary": "The Reserve Bank is expected to hold the cash rate at 4.85%, with cash rate futures pricing a 97% chance of no change.",
+      "source": "The Motley Fool Australia",
+      "url": "https://www.fool.com.au/2026/12/08/5-things-to-watch-on-the-asx-200-on-tuesday-08-december-2026/"
+    },
+    {
+      "headline": "Weak US payrolls.",
+      "summary": "Nonfarm payrolls fell 6,000 in November against a 90,000 consensus, while the unemployment rate dropped to 4.0%.",
+      "source": "FNArena",
+      "url": "https://fnarena.com/2026/12/07/the-monday-report-07-december-2026/"
+    },
+    {
+      "headline": "US inflation due Thursday.",
+      "summary": "November CPI is expected to show a 3.7% annual rise, with prices lifted since March by the US war with Iran and its effect on oil supplies.",
+      "source": "AP via Korea Times",
+      "url": "https://www.koreatimes.co.kr/world/20261208/market-turmoil-hits-tech-again-as-nasdaq-slides-15-and-tesla-tumbles-10"
+    },
+    {
+      "headline": "Oil slips.",
+      "summary": "Brent fell about 2% to roughly US$89.5-89.7/bbl; it has swung between about US$72 and US$114 since February.",
+      "source": "The Motley Fool Australia",
+      "url": "https://www.fool.com.au/2026/12/08/5-things-to-watch-on-the-asx-200-on-tuesday-08-december-2026/"
+    }
+  ],
+  "coming_up": "Wednesday 9 December (US time): Federal Reserve rate decision, with Broadcom earnings after the close. Thursday 10 December (US time): US November CPI."
+}

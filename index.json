@@ -1,12 +1,32 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T07:17:00+11:00",
+  "updated_at": "2026-12-08T08:18:06+11:00",
   "briefs": [
     {
       "date": "2026-12-08",
-      "status": "delayed",
-      "delayed_reason": "The US session had not yet closed at 07:15 Sydney, so overnight closes could not be verified.",
-      "retry_at": "2026-12-08T08:15:00+11:00"
+      "status": "published",
+      "published_at": "2026-12-08T08:18:06+11:00",
+      "implied_open_pct": 0.33,
+      "implied_open_points": 30.2,
+      "scoreboard": {
+        "sp500": 7222.54,
+        "nasdaq": 23826.04,
+        "dow": 50420.61,
+        "vix": 23.29,
+        "us10y": 5.0,
+        "audusd": 0.6582,
+        "brent": 89.53,
+        "gold": 3777.97,
+        "iron_ore": 91.08
+      },
+      "headlines": [
+        "Nvidia delays its quarterly filing.",
+        "Tesla and SpaceX end merger talks.",
+        "RBA decision today.",
+        "Weak US payrolls.",
+        "US inflation due Thursday.",
+        "Oil slips."
+      ]
     },
     {
       "date": "2026-12-07",
