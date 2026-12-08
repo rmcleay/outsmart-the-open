@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "status": "published",
+  "published_at": "2026-12-09T08:20:27+11:00",
+  "session_covered": "US and European sessions of Tuesday 8 December",
+  "intro": "This brief covers the US and European sessions of Tuesday 8 December. Note that the iron ore figure reflects TradingView CFR China pricing (US$91.08/t, -1.21%) rather than TradingView SGX (US$90.65/t, +0.11%), while SPI 200 futures use the midpoint of the CNBC and TradingView range (9,148-9,166, or -0.20% to +0.00%).",
+  "scoreboard": [
+    {
+      "key": "sp500",
+      "name": "S&P 500",
+      "value": 7257.08,
+      "unit": "pts",
+      "change": 0.48,
+      "change_unit": "%"
+    },
+    {
+      "key": "nasdaq",
+      "name": "NASDAQ Composite",
+      "value": 24026.1,
+      "unit": "pts",
+      "change": 0.84,
+      "change_unit": "%"
+    },
+    {
+      "key": "dow",
+      "name": "Dow Jones Industrial Average",
+      "value": 50738.8,
+      "unit": "pts",
+      "change": 0.63,
+      "change_unit": "%"
+    },
+    {
+      "key": "vix",
+      "name": "VIX",
+      "value": 21.84,
+      "unit": "pts",
+      "change": -6.06,
+      "change_unit": "%"
+    },
+    {
+      "key": "us10y",
+      "name": "US 10-year Treasury yield",
+      "value": 5.02,
+      "unit": "%",
+      "change": 2.0,
+      "change_unit": "bp"
+    },
+    {
+      "key": "audusd",
+      "name": "AUD/USD",
+      "value": 0.6578,
+      "unit": "US$",
+      "change": -0.03,
+      "change_unit": "%"
+    },
+    {
+      "key": "brent",
+      "name": "Brent crude",
+      "value": 90.71,
+      "unit": "US$/bbl",
+      "change": 0.91,
+      "change_unit": "%"
+    },
+    {
+      "key": "gold",
+      "name": "Spot gold",
+      "value": 3758.07,
+      "unit": "US$/oz",
+      "change": -0.51,
+      "change_unit": "%"
+    },
+    {
+      "key": "iron_ore",
+      "name": "Iron ore (62% Fe, CFR China)",
+      "value": 91.08,
+      "unit": "US$/t",
+      "change": -1.21,
+      "change_unit": "%"
+    }
+  ],
+  "footnotes": [
+    "Iron ore (62% Fe, CFR China): TradingView US$91.08/t (-1.21%) shown; TradingView (SGX) US$90.65/t (+0.11%).",
+    "SPI 200 futures: sources agreed on direction but differed on level (range 9,148-9,166 (-0.20% to +0.00% across CNBC, TradingView)); midpoint used."
+  ],
+  "setup": {
+    "spi_level": 9157.0,
+    "spi_change_pct": -0.1,
+    "implied_open": 9126.7,
+    "implied_open_points": -9.1,
+    "implied_open_pct": -0.1,
+    "prior_close": 9135.8,
+    "prior_close_change_pct": null,
+    "approximate": true,
+    "summary": "SPI 200 futures are at 9,157, down 0.10% (range 9,148-9,166 (-0.20% to +0.00% across CNBC, TradingView)). Applied to the prior ASX 200 cash close of 9,135.8, that implies an open near 9,126.7, down about 9.1 points (-0.10%)."
+  },
+  "local_events": [
+    "No major scheduled Australian macro releases flagged on today's calendar."
+  ],
+  "what_moved": "US equities rebounded on Tuesday as gains in software and technology shares lifted the Dow Jones Industrial Average (+0.63% to 50,738.80) out of a three-day slide, while the S&P 500 rose 0.48% to 7,257.08 and the NASDAQ Composite added 0.84% to 24,026.10. Moves came alongside a slight rise in the US 10-year Treasury yield to 5.02% (+2.0 bp) ahead of this week's Federal Reserve decision and softer European equities. Among S&P 500 sectors, Communication Services (+1.69%) and Information Technology (+1.48%) led the advance, while Materials (-1.14%) and Utilities (-1.00%) lagged.",
+  "news": [
+    {
+      "headline": "Software rebound lifts US benchmarks out of three-day slide.",
+      "summary": "Wall Street recovered recent losses on Tuesday, led by software names including Microsoft (+4%), CrowdStrike (nearly +5%), Palantir (almost +4%), and Palo Alto Networks (+3%).",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html"
+    },
+    {
+      "headline": "RBA holds cash rate steady at 4.85% in unanimous decision.",
+      "summary": "The Reserve Bank of Australia left its benchmark rate unchanged as expected, pausing further tightening ahead of its next policy meeting in February.",
+      "source": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602"
+    },
+    {
+      "headline": "Fed survey points to another rate hike by spring after December decision.",
+      "summary": "Most respondents to a CNBC Fed survey expect inflation pressures broader than energy will push Chair Kevin Warsh and the central bank toward an additional rate increase by spring following an expected hike this week.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
+    },
+    {
+      "headline": "S&P reviews Nvidia credit rating amid executive governance scrutiny.",
+      "summary": "S&P is reviewing Nvidia's AA credit rating as governance concerns surrounding CEO Jensen Huang weigh on the chipmaker's bonds and credit spreads.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html"
+    },
+    {
+      "headline": "US prosecutors charge Chinese executive over alleged Nvidia chip smuggling.",
+      "summary": "The US Department of Justice brought its first known criminal prosecution over the diversion of restricted Nvidia GPUs to China, underscoring ongoing export-control enforcement.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
+    },
+    {
+      "headline": "Australia takes China-linked rare earths investors to Federal Court.",
+      "summary": "The federal government launched court action against four China-linked investors in Northern Minerals on national security grounds over alleged non-compliance with a divestment order.",
+      "source": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-08/northern-minerals-investors-with-china-links-face-court-action/107475358"
+    },
+    {
+      "headline": "Trafigura declares $8.05 billion dividend following Iran war oil windfall.",
+      "summary": "The Swiss commodities trader announced the payout to 1,400 traders and senior executives after profiting from energy market volatility tied to the Iran conflict.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html"
+    }
+  ],
+  "coming_up": "The US Federal Reserve hands down its interest rate decision (forecast 4.25% vs 4.00% prior), economic projections, and statement on Thursday 10 December at 06:00 AEDT, followed by the FOMC press conference at 06:30 AEDT. Attention then turns to US November CPI data on Friday 11 December at 00:30 AEDT (headline y/y forecast 3.7%, core y/y forecast 2.9%)."
+}

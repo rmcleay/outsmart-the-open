@@ -1,7 +1,34 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T08:18:06+11:00",
+  "updated_at": "2026-12-09T08:20:27+11:00",
   "briefs": [
+    {
+      "date": "2026-12-09",
+      "status": "published",
+      "published_at": "2026-12-09T08:20:27+11:00",
+      "implied_open_pct": -0.1,
+      "implied_open_points": -9.1,
+      "scoreboard": {
+        "sp500": 7257.08,
+        "nasdaq": 24026.1,
+        "dow": 50738.8,
+        "vix": 21.84,
+        "us10y": 5.02,
+        "audusd": 0.6578,
+        "brent": 90.71,
+        "gold": 3758.07,
+        "iron_ore": 91.08
+      },
+      "headlines": [
+        "Software rebound lifts US benchmarks out of three-day slide.",
+        "RBA holds cash rate steady at 4.85% in unanimous decision.",
+        "Fed survey points to another rate hike by spring after December decision.",
+        "S&P reviews Nvidia credit rating amid executive governance scrutiny.",
+        "US prosecutors charge Chinese executive over alleged Nvidia chip smuggling.",
+        "Australia takes China-linked rare earths investors to Federal Court.",
+        "Trafigura declares $8.05 billion dividend following Iran war oil windfall."
+      ]
+    },
     {
       "date": "2026-12-08",
       "status": "published",
@@ -42,7 +69,7 @@
         "us10y": 5.02,
         "audusd": 0.6584,
         "brent": 91.63,
-        "gold": 3790,
+        "gold": 3790.0,
         "iron_ore": 90.9
       },
       "headlines": [
@@ -84,8 +111,6 @@
       "date": "2026-12-03",
       "status": "published",
       "published_at": "2026-12-03T08:30:00+11:00",
-      "implied_open_pct": null,
-      "implied_open_points": null,
       "scoreboard": {
         "sp500": 7401.26,
         "nasdaq": 24689.01,
@@ -110,8 +135,6 @@
       "date": "2026-12-02",
       "status": "published",
       "published_at": "2026-12-02T08:18:16+11:00",
-      "implied_open_pct": null,
-      "implied_open_points": null,
       "scoreboard": {
         "sp500": 7404.2,
         "nasdaq": 24800.05,
@@ -120,7 +143,7 @@
         "us10y": 5.05,
         "audusd": 0.6625,
         "brent": 94.56,
-        "gold": 3607,
+        "gold": 3607.0,
         "iron_ore": 91.28
       },
       "headlines": [
@@ -137,8 +160,6 @@
       "date": "2026-12-01",
       "status": "published",
       "published_at": "2026-12-01T08:17:46+11:00",
-      "implied_open_pct": null,
-      "implied_open_points": null,
       "scoreboard": {
         "sp500": 7344.73,
         "nasdaq": 24479.21,
@@ -185,8 +206,6 @@
       "date": "2026-11-27",
       "status": "published",
       "published_at": "2026-11-27T08:18:15+11:00",
-      "implied_open_pct": null,
-      "implied_open_points": null,
       "scoreboard": {
         "sp500": 7182.78,
         "nasdaq": 23585.8,
@@ -211,8 +230,6 @@
       "date": "2026-11-26",
       "status": "published",
       "published_at": "2026-11-26T08:18:24+11:00",
-      "implied_open_pct": null,
-      "implied_open_points": null,
       "scoreboard": {
         "sp500": 7182.78,
         "nasdaq": 23585.8,
@@ -237,8 +254,6 @@
       "date": "2026-11-25",
       "status": "published",
       "published_at": "2026-11-25T08:18:38+11:00",
-      "implied_open_pct": null,
-      "implied_open_points": null,
       "scoreboard": {
         "sp500": 7201.09,
         "nasdaq": 23733.54,
@@ -368,8 +383,6 @@
       "date": "2026-11-18",
       "status": "published",
       "published_at": "2026-11-18T08:32:00+11:00",
-      "implied_open_pct": null,
-      "implied_open_points": null,
       "scoreboard": {
         "sp500": 7340.53,
         "nasdaq": 24328.38,
@@ -451,7 +464,6 @@
       "status": "published",
       "published_at": "2026-11-13T08:20:00+11:00",
       "implied_open_pct": -0.27,
-      "implied_open_points": null,
       "scoreboard": {
         "sp500": 7592.4,
         "nasdaq": 25366.09,
@@ -533,7 +545,6 @@
       "status": "published",
       "published_at": "2026-11-10T08:18:22+11:00",
       "implied_open_pct": 0.8,
-      "implied_open_points": null,
       "scoreboard": {
         "sp500": 7549.94,
         "nasdaq": 25253.14,
@@ -585,8 +596,6 @@
       "date": "2026-11-06",
       "status": "published",
       "published_at": "2026-11-06T08:18:30+11:00",
-      "implied_open_pct": null,
-      "implied_open_points": null,
       "scoreboard": {
         "sp500": 7353.73,
         "nasdaq": 24315.0,
@@ -648,7 +657,7 @@
         "us10y": 4.95,
         "audusd": 0.6965,
         "brent": 103.6,
-        "gold": 3923,
+        "gold": 3923.0,
         "iron_ore": 91.03
       },
       "headlines": [
@@ -665,8 +674,6 @@
       "date": "2026-11-03",
       "status": "published",
       "published_at": "2026-11-03T08:20:38+11:00",
-      "implied_open_pct": null,
-      "implied_open_points": null,
       "scoreboard": {
         "sp500": 7541.4,
         "nasdaq": 25164.32,
@@ -1012,8 +1019,6 @@
       "date": "2026-10-15",
       "status": "published",
       "published_at": "2026-10-15T06:43:32+11:00",
-      "implied_open_pct": null,
-      "implied_open_points": null,
       "scoreboard": {
         "sp500": 7704.36,
         "dow": 51497.86,
@@ -1065,8 +1070,6 @@
       "date": "2026-10-13",
       "status": "published",
       "published_at": "2026-10-13T06:42:30+11:00",
-      "implied_open_pct": null,
-      "implied_open_points": null,
       "scoreboard": {
         "sp500": 7800.2,
         "nasdaq": 27232.53,
@@ -1093,8 +1096,6 @@
       "date": "2026-10-12",
       "status": "published",
       "published_at": "2026-10-12T06:41:33+11:00",
-      "implied_open_pct": null,
-      "implied_open_points": null,
       "scoreboard": {
         "sp500": 7811.54,
         "nasdaq": 27366.17,
@@ -1119,8 +1120,6 @@
       "date": "2026-10-09",
       "status": "published",
       "published_at": "2026-10-09T06:42:16+11:00",
-      "implied_open_pct": null,
-      "implied_open_points": null,
       "scoreboard": {
         "sp500": 7760.19,
         "vix": 15.84,
@@ -1144,8 +1143,6 @@
       "date": "2026-10-08",
       "status": "published",
       "published_at": "2026-10-08T06:41:12+11:00",
-      "implied_open_pct": null,
-      "implied_open_points": null,
       "scoreboard": {
         "sp500": 7798.0,
         "nasdaq": 27511.0,
@@ -1169,8 +1166,6 @@
       "date": "2026-10-07",
       "status": "published",
       "published_at": "2026-10-07T06:41:22+11:00",
-      "implied_open_pct": null,
-      "implied_open_points": null,
       "scoreboard": {
         "sp500": 7825.0,
         "nasdaq": 27646.0,
@@ -1195,8 +1190,6 @@
       "date": "2026-10-06",
       "status": "published",
       "published_at": "2026-10-06T06:40:37+11:00",
-      "implied_open_pct": null,
-      "implied_open_points": null,
       "scoreboard": {
         "sp500": 7788.99,
         "nasdaq": 27403.57,
@@ -1217,8 +1210,6 @@
       "date": "2026-10-05",
       "status": "published",
       "published_at": "2026-10-05T06:40:32+11:00",
-      "implied_open_pct": null,
-      "implied_open_points": null,
       "scoreboard": {
         "sp500": 7722.72,
         "nasdaq": 27190.86,
@@ -1244,8 +1235,6 @@
       "date": "2026-10-02",
       "status": "published",
       "published_at": "2026-10-02T05:40:46+10:00",
-      "implied_open_pct": null,
-      "implied_open_points": null,
       "scoreboard": {
         "sp500": 7673.89,
         "nasdaq": 26929.52,
@@ -1269,8 +1258,6 @@
       "date": "2026-10-01",
       "status": "published",
       "published_at": "2026-10-01T05:41:45+10:00",
-      "implied_open_pct": null,
-      "implied_open_points": null,
       "scoreboard": {
         "sp500": 7704.0,
         "nasdaq": 26997.0,
@@ -1294,8 +1281,6 @@
       "date": "2026-09-30",
       "status": "published",
       "published_at": "2026-09-30T05:40:51+10:00",
-      "implied_open_pct": null,
-      "implied_open_points": null,
       "scoreboard": {
         "sp500": 7672.6,
         "dow": 51352.67,
@@ -1320,8 +1305,6 @@
       "date": "2026-09-29",
       "status": "published",
       "published_at": "2026-09-29T05:41:10+10:00",
-      "implied_open_pct": null,
-      "implied_open_points": null,
       "scoreboard": {
         "vix": 15.9,
         "us10y": 5.23,
@@ -1342,8 +1325,6 @@
       "date": "2026-09-28",
       "status": "published",
       "published_at": "2026-09-28T05:46:17+10:00",
-      "implied_open_pct": null,
-      "implied_open_points": null,
       "scoreboard": {
         "sp500": 7743.41,
         "nasdaq": 27068.72,
