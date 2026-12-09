@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "status": "published",
+  "published_at": "2026-12-10T08:20:00+11:00",
+  "session_covered": "US and European sessions of Wednesday 9 December",
+  "intro": "This brief covers the US and European sessions of Wednesday 9 December. Data providers agreed on direction but differed slightly on levels for Brent crude, iron ore, and SPI 200 futures, with the SPI midpoint used to estimate the local open.",
+  "scoreboard": [
+    {
+      "key": "sp500",
+      "name": "S&P 500",
+      "value": 7258.07,
+      "unit": "pts",
+      "change": 0.01,
+      "change_unit": "%"
+    },
+    {
+      "key": "nasdaq",
+      "name": "NASDAQ Composite",
+      "value": 24063.38,
+      "unit": "pts",
+      "change": 0.16,
+      "change_unit": "%"
+    },
+    {
+      "key": "dow",
+      "name": "Dow Jones Industrial Average",
+      "value": 50735.17,
+      "unit": "pts",
+      "change": -0.01,
+      "change_unit": "%"
+    },
+    {
+      "key": "vix",
+      "name": "VIX",
+      "value": 20.73,
+      "unit": "pts",
+      "change": -5.04,
+      "change_unit": "%"
+    },
+    {
+      "key": "us10y",
+      "name": "US 10-year Treasury yield",
+      "value": 4.96,
+      "unit": "%",
+      "change": -4.5,
+      "change_unit": "bp"
+    },
+    {
+      "key": "audusd",
+      "name": "AUD/USD",
+      "value": 0.6601,
+      "unit": "US$",
+      "change": 0.34,
+      "change_unit": "%"
+    },
+    {
+      "key": "brent",
+      "name": "Brent crude",
+      "value": 89.92,
+      "unit": "US$/bbl",
+      "change": -0.91,
+      "change_unit": "%"
+    },
+    {
+      "key": "gold",
+      "name": "Spot gold",
+      "value": 3831.06,
+      "unit": "US$/oz",
+      "change": 1.97,
+      "change_unit": "%"
+    },
+    {
+      "key": "iron_ore",
+      "name": "Iron ore (62% Fe, CFR China)",
+      "value": 90.91,
+      "unit": "US$/t",
+      "change": -0.19,
+      "change_unit": "%"
+    }
+  ],
+  "footnotes": [
+    "Brent crude: CNBC US$89.92/bbl (-0.91%) shown; TradingView US$89.70/bbl (-1.16%).",
+    "Iron ore (62% Fe, CFR China): TradingView US$90.91/t (-0.19%) shown; TradingView (SGX) US$91.30/t (0.00%).",
+    "SPI 200 futures: sources agreed on direction but differed on level (range 9,100-9,130 (+0.00% to +0.33% across CNBC, TradingView)); midpoint used."
+  ],
+  "setup": {
+    "spi_level": 9115.0,
+    "spi_change_pct": 0.17,
+    "implied_open": 9099.8,
+    "implied_open_points": 15.4,
+    "implied_open_pct": 0.17,
+    "prior_close": 9084.4,
+    "prior_close_change_pct": null,
+    "approximate": true,
+    "summary": "SPI 200 futures are at 9,115, up 0.17% (range 9,100-9,130 (+0.00% to +0.33% across CNBC, TradingView)). Applied to the prior ASX 200 cash close of 9,084.4, that implies an open near 9,099.8, up about 15.4 points (+0.17%)."
+  },
+  "local_events": [
+    "No major scheduled Australian macro releases flagged on today's calendar."
+  ],
+  "what_moved": "US equities staged a late recovery to finish near flat after the Federal Reserve lifted interest rates and signalled two further hikes in 2027, while spot gold rallied 1.97% and the US 10-year yield eased 4.5 basis points to 4.96%. Materials (+1.25%), Industrials (+1.09%), and Information Technology (+0.81%) led the S&P 500, offsetting losses in Health Care (-0.7%), Consumer Staples (-0.64%), and Consumer Discretionary (-0.41%).",
+  "news": [
+    {
+      "headline": "Federal Reserve lifts rates and signals two more hikes in 2027.",
+      "summary": "The US central bank raised its benchmark rate at its final meeting of the year and projected two additional increases next year amid persistent inflation and presidential pressure. Higher-for-longer US rate expectations carry global discount-rate and currency implications for Australian and international equity ETFs.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+    },
+    {
+      "headline": "Wall Street rebounds from steep intraday losses to close flat.",
+      "summary": "The S&P 500 (+0.01%) and Nasdaq Composite (+0.16%) recovered from intraday declines of 1.4% and 1.5% following the Fed decision, while the Dow (-0.01%) erased most of a near-600-point drop. Volatility eased into the close with the VIX down 5.04% to 20.73.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+    },
+    {
+      "headline": "US Congress races to avert Friday government shutdown.",
+      "summary": "The US House advanced a stopgap funding bill while the Senate weighs a competing proposal ahead of a Friday funding deadline. Prolonged fiscal brinkmanship adds near-term uncertainty for Treasury markets and US risk sentiment.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html"
+    },
+    {
+      "headline": "Australian Treasury flags billion-dollar savings ahead of budget update.",
+      "summary": "Treasurer Jim Chalmers has signalled major spending reductions in Friday's mid-year budget review, with green subsidies and the fuel tax credit scheme under scrutiny. Policy changes to energy rebates and diesel credits could influence local fiscal settings and sector sentiment.",
+      "source": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-10/diesel-credits-or-battery-rebate-where-the-myefo-axe-could-fall/107474240"
+    },
+    {
+      "headline": "US warns Venezuelan opposition over oil contract reviews.",
+      "summary": "US Secretary of State Marco Rubio cautioned Venezuela's opposition against cancelling US-negotiated oil agreements if it wins a future election. The comments highlight ongoing geopolitical risks around global crude supply as Brent settled near US$89.92 a barrel.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html"
+    },
+    {
+      "headline": "Microsoft suffers sharpest drop since February on cloud and cyber concerns.",
+      "summary": "Analysts attributed the heavyweight tech selloff to cybersecurity jitters and new European cloud regulations. Large-cap regulatory headwinds remain a key swing factor for broad US and global technology ETFs.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16"
+    },
+    {
+      "headline": "Broadcom reports quarterly results amid AI infrastructure scrutiny.",
+      "summary": "Broadcom released its fourth-quarter earnings as investor concerns over AI capital expenditure continue to weigh on parts of the semiconductor sector. Mega-cap chipmaker results remain closely watched for signals on broader tech-sector earnings momentum.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+    }
+  ],
+  "coming_up": "Attention turns to US November CPI and Core CPI data at 00:30 AEDT on Friday 11 December, with headline annual inflation forecast to hold at 3.7% and core inflation expected to tick up to 2.9%. Locally, Treasurer Jim Chalmers will deliver Australia's mid-year economic and fiscal outlook on Friday 11 December, ahead of the US federal government funding deadline later that day."
+}
