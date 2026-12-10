@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "status": "published",
+  "published_at": "2026-12-11T08:20:05+11:00",
+  "session_covered": "US and European sessions of Thursday 10 December",
+  "intro": "This brief covers the US and European sessions of Thursday 10 December. Minor feed variances are noted on the US 10-year Treasury yield (-1.4 bp on CNBC versus -4.0 bp on TradingView), Brent crude (US$89.70/bbl on CNBC versus US$90.18/bbl on TradingView), and iron ore (US$91.46/t CFR China versus US$90.35/t on SGX).",
+  "scoreboard": [
+    {
+      "key": "sp500",
+      "name": "S&P 500",
+      "value": 7046.57,
+      "unit": "pts",
+      "change": -2.91,
+      "change_unit": "%"
+    },
+    {
+      "key": "nasdaq",
+      "name": "NASDAQ Composite",
+      "value": 23334.34,
+      "unit": "pts",
+      "change": -3.03,
+      "change_unit": "%"
+    },
+    {
+      "key": "dow",
+      "name": "Dow Jones Industrial Average",
+      "value": 49148.59,
+      "unit": "pts",
+      "change": -3.13,
+      "change_unit": "%"
+    },
+    {
+      "key": "vix",
+      "name": "VIX",
+      "value": 26.23,
+      "unit": "pts",
+      "change": 26.53,
+      "change_unit": "%"
+    },
+    {
+      "key": "us10y",
+      "name": "US 10-year Treasury yield",
+      "value": 4.92,
+      "unit": "%",
+      "change": -1.4,
+      "change_unit": "bp"
+    },
+    {
+      "key": "audusd",
+      "name": "AUD/USD",
+      "value": 0.6501,
+      "unit": "US$",
+      "change": -1.53,
+      "change_unit": "%"
+    },
+    {
+      "key": "brent",
+      "name": "Brent crude",
+      "value": 89.7,
+      "unit": "US$/bbl",
+      "change": null,
+      "change_unit": "%"
+    },
+    {
+      "key": "gold",
+      "name": "Spot gold",
+      "value": 3690.51,
+      "unit": "US$/oz",
+      "change": -3.77,
+      "change_unit": "%"
+    },
+    {
+      "key": "iron_ore",
+      "name": "Iron ore (62% Fe, CFR China)",
+      "value": 91.46,
+      "unit": "US$/t",
+      "change": 0.6,
+      "change_unit": "%"
+    }
+  ],
+  "footnotes": [
+    "US 10-year Treasury yield: CNBC 4.92% (-1.4 bp) shown; TradingView 4.92% (-4.0 bp).",
+    "Brent crude: CNBC US$89.70/bbl (n/a) shown; TradingView US$90.18/bbl (+0.54%).",
+    "Iron ore (62% Fe, CFR China): TradingView US$91.46/t (+0.60%) shown; TradingView (SGX) US$90.35/t (-0.39%)."
+  ],
+  "setup": {
+    "spi_level": 8982.0,
+    "spi_change_pct": -1.51,
+    "implied_open": 8959.1,
+    "implied_open_points": -137.4,
+    "implied_open_pct": -1.51,
+    "prior_close": 9096.5,
+    "prior_close_change_pct": null,
+    "approximate": false,
+    "summary": "SPI 200 futures are at 8,982, down 1.51% (CNBC and TradingView agree). Applied to the prior ASX 200 cash close of 9,096.5, that implies an open near 8,959.1, down about 137.4 points (-1.51%)."
+  },
+  "local_events": [
+    "Mid-Year Economic and Fiscal Outlook at 11:03 AEDT"
+  ],
+  "what_moved": "US equities fell sharply as artificial intelligence infrastructure funding concerns and sticky annual inflation drove broad risk-off selling, pushing the S&P 500 down 2.91%, the Nasdaq Composite down 3.03%, and the Dow Jones Industrial Average down 3.13%. Sentiment weakened after Nscale halted construction on an Anthropic-linked West Virginia data centre campus to secure funding, dragging on industrial and cloud infrastructure shares alongside renewed congressional scrutiny of Nvidia over China chip flows. Meanwhile, US November consumer prices dipped 0.1% on the month on lower petrol costs, leaving the annual inflation rate steady at 3.7%. All 11 S&P 500 sectors ended lower, with Consumer Staples (-1.62%) and Communication Services (-1.63%) falling least, while Information Technology (-4.15%), Materials (-3.92%), and Industrials (-3.65%) led the declines.",
+  "news": [
+    {
+      "headline": "Wall Street tumbles as AI data centre halt and inflation weigh on sentiment.",
+      "summary": "The Dow fell 1,586.58 points (-3.13%) for its worst session since early November, while the VIX jumped 26.53% to 26.23. Losses accelerated after Nscale paused work on a West Virginia data centre campus pending funding, hitting Caterpillar and neocloud stocks alongside Nvidia.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+    },
+    {
+      "headline": "US consumer prices dip in November while annual inflation holds at 3.7%.",
+      "summary": "Headline US CPI eased 0.1% month-on-month in November due to lower petrol prices, matching consensus forecasts. However, the annual rate remained elevated at 3.7%, with persistent price pressure across staples such as food and electricity.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+    },
+    {
+      "headline": "Fed Chair Warsh defends interest rate hike despite equity market volatility.",
+      "summary": "Federal Reserve Chairman Kevin Warsh stood by the central bank's latest rate increase even as US stocks slid and the White House pressed for lower borrowing costs. Tighter policy expectations continue to keep US 10-year Treasury yields elevated near 4.92%.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html"
+    },
+    {
+      "headline": "US budget deficit climbs 28% year-on-year on rising debt financing costs.",
+      "summary": "The US federal budget deficit widened in November to exceed half a trillion dollars just two months into the fiscal year. Higher interest payments on public debt drove the 28% annual increase in the shortfall.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html"
+    },
+    {
+      "headline": "Swiss National Bank holds policy rate at 0% in final 2026 decision.",
+      "summary": "Switzerland's central bank kept its benchmark interest rate unchanged at zero at its final monetary policy meeting of the year. The hold underscores the widening policy divergence between low-rate European central banks and the Federal Reserve.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html"
+    },
+    {
+      "headline": "Nvidia outlines chip-tracking measures during US congressional hearing.",
+      "summary": "Nvidia chief executive Jensen Huang told US lawmakers the company will overhaul chip sales controls to prevent unauthorised diversion to China. Heightened regulatory and geopolitical scrutiny weighed on semiconductor shares during the session.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4"
+    },
+    {
+      "headline": "Nasdaq and Cboe advance plans for tokenised equity and ETF trading.",
+      "summary": "Nasdaq announced plans to launch its Latitude ATS venue for tokenised stocks in the second quarter of 2027, a day after Cboe Global Markets unveiled a collaboration with Ondo Finance to explore on-chain listed ETFs and equities. The moves signal growing institutional infrastructure for blockchain-settled funds.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html"
+    }
+  ],
+  "coming_up": "Following the overnight release of US November CPI figures at 00:30 AEDT on Friday 11 December, domestic attention turns to Australia's Mid-Year Economic and Fiscal Outlook scheduled for 11:03 AEDT today. No further high-impact US macro releases are listed on the immediate calendar."
+}

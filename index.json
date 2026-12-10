@@ -1,7 +1,34 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T08:20:00+11:00",
+  "updated_at": "2026-12-11T08:20:05+11:00",
   "briefs": [
+    {
+      "date": "2026-12-11",
+      "status": "published",
+      "published_at": "2026-12-11T08:20:05+11:00",
+      "implied_open_pct": -1.51,
+      "implied_open_points": -137.4,
+      "scoreboard": {
+        "sp500": 7046.57,
+        "nasdaq": 23334.34,
+        "dow": 49148.59,
+        "vix": 26.23,
+        "us10y": 4.92,
+        "audusd": 0.6501,
+        "brent": 89.7,
+        "gold": 3690.51,
+        "iron_ore": 91.46
+      },
+      "headlines": [
+        "Wall Street tumbles as AI data centre halt and inflation weigh on sentiment.",
+        "US consumer prices dip in November while annual inflation holds at 3.7%.",
+        "Fed Chair Warsh defends interest rate hike despite equity market volatility.",
+        "US budget deficit climbs 28% year-on-year on rising debt financing costs.",
+        "Swiss National Bank holds policy rate at 0% in final 2026 decision.",
+        "Nvidia outlines chip-tracking measures during US congressional hearing.",
+        "Nasdaq and Cboe advance plans for tokenised equity and ETF trading."
+      ]
+    },
     {
       "date": "2026-12-10",
       "status": "published",
