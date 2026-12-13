@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "status": "published",
+  "published_at": "2026-12-14T08:00:18+11:00",
+  "session_covered": "US and European sessions of Friday 11 December",
+  "intro": "This brief covers the US and European sessions of Friday 11 December ahead of the ASX open on Monday 14 December 2026. Note a material sourcing divergence on Brent crude, with CNBC shown at US$84.77/bbl (change unavailable) while TradingView quoted US$89.50/bbl (+5.58%), alongside minor feed differences for US 10-year Treasury yields, AUD/USD, spot gold, and iron ore.",
+  "scoreboard": [
+    {
+      "key": "sp500",
+      "name": "S&P 500",
+      "value": 7066.17,
+      "unit": "pts",
+      "change": 0.28,
+      "change_unit": "%"
+    },
+    {
+      "key": "nasdaq",
+      "name": "NASDAQ Composite",
+      "value": 23587.96,
+      "unit": "pts",
+      "change": 1.09,
+      "change_unit": "%"
+    },
+    {
+      "key": "dow",
+      "name": "Dow Jones Industrial Average",
+      "value": 48993.88,
+      "unit": "pts",
+      "change": -0.31,
+      "change_unit": "%"
+    },
+    {
+      "key": "vix",
+      "name": "VIX",
+      "value": 23.24,
+      "unit": "pts",
+      "change": -11.37,
+      "change_unit": "%"
+    },
+    {
+      "key": "us10y",
+      "name": "US 10-year Treasury yield",
+      "value": 4.89,
+      "unit": "%",
+      "change": -3.4,
+      "change_unit": "bp"
+    },
+    {
+      "key": "audusd",
+      "name": "AUD/USD",
+      "value": 0.6518,
+      "unit": "US$",
+      "change": -0.06,
+      "change_unit": "%"
+    },
+    {
+      "key": "brent",
+      "name": "Brent crude",
+      "value": 84.77,
+      "unit": "US$/bbl",
+      "change": null,
+      "change_unit": "%"
+    },
+    {
+      "key": "gold",
+      "name": "Spot gold",
+      "value": 3730.06,
+      "unit": "US$/oz",
+      "change": 1.29,
+      "change_unit": "%"
+    },
+    {
+      "key": "iron_ore",
+      "name": "Iron ore (62% Fe, CFR China)",
+      "value": 89.75,
+      "unit": "US$/t",
+      "change": -0.17,
+      "change_unit": "%"
+    }
+  ],
+  "footnotes": [
+    "US 10-year Treasury yield: CNBC 4.89% (-3.4 bp) shown; TradingView 4.90% (-1.4 bp).",
+    "AUD/USD: CNBC US$0.6518 (-0.06%) shown; TradingView US$0.6524 (+0.31%).",
+    "Brent crude: CNBC US$84.77/bbl (n/a) shown; TradingView quoted US$89.50/bbl (+5.58%).",
+    "Spot gold: TradingView US$3,730.06/oz (+1.29%) shown; CNBC US$3,729.54/oz (-0.04%).",
+    "Iron ore (62% Fe, CFR China): TradingView (SGX) US$89.75/t (-0.17%) shown; TradingView US$90.39/t (-0.65%)."
+  ],
+  "setup": {
+    "spi_level": 8911.0,
+    "spi_change_pct": 0.35,
+    "implied_open": 8905.9,
+    "implied_open_points": 31.1,
+    "implied_open_pct": 0.35,
+    "prior_close": 8874.8,
+    "prior_close_change_pct": null,
+    "approximate": false,
+    "summary": "SPI 200 futures are at 8,911, up 0.35% (CNBC and TradingView agree). Applied to the prior ASX 200 cash close of 8,874.8, that implies an open near 8,905.9, up about 31.1 points (+0.35%)."
+  },
+  "local_events": [
+    "No major scheduled Australian macro releases flagged on today's calendar."
+  ],
+  "what_moved": "US equities finished mixed as technology and communication services shares outperformed while energy and utilities dragged, lifting the Nasdaq Composite by 1.09% and the S&P 500 by 0.28% while the Dow Jones Industrial Average fell 0.31%. The VIX dropped 11.37% to 23.24 and the US 10-year Treasury yield eased 3.4 basis points to 4.89%, as investors weighed November's 3.7% annual US CPI reading against hawkish Federal Reserve rhetoric and Middle East conflict risks. Communication Services (+1.32%) and Information Technology (+1.21%) led S&P 500 sectors, whereas Energy (-4.81%) and Utilities (-2.5%) recorded the steepest declines. Earlier, European benchmarks closed lower—led down by Germany's DAX (-1.13%), the FTSE 100 (-0.79%), and the STOXX 600 (-0.64%)—following a 3.76% decline in Japan's Nikkei 225.",
+  "news": [
+    {
+      "headline": "Three oil tankers hit mines in Strait of Hormuz.",
+      "summary": "Iran's Islamic Revolutionary Guard Corps Navy reported on Sunday that three oil tankers struck sea mines and caught fire in the Strait of Hormuz on Saturday night despite US air cover and escort. Any disruption through the chokepoint poses direct supply and inflation risks for global energy markets.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html"
+    },
+    {
+      "headline": "US annual inflation holds at 3.7% in November.",
+      "summary": "US consumer prices dipped 0.1% on the month in November, leaving the annual CPI rate at 3.7%. Sticky headline inflation continues to underpin higher interest rate expectations and bond yields.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+    },
+    {
+      "headline": "Fed turns more hawkish amid inflation spillover effects.",
+      "summary": "Federal Reserve officials have shifted toward tougher rhetoric on raising interest rates following more than a year of elevated US inflation driven by spillover effects. Tighter US monetary policy expectations remain a key headwind for global rates and equity valuations.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b"
+    },
+    {
+      "headline": "Market gauges signal strain under tighter Fed policy.",
+      "summary": "Several US financial market indicators are flashing warnings about economic resilience amid concerns that tighter Federal Reserve policy will weigh on growth. Slower US momentum directly affects cyclical sectors and global equity benchmarks.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4"
+    },
+    {
+      "headline": "Trump set to meet Xi and sign Vietnam deal at G20.",
+      "summary": "US President Donald Trump is expected to sign a trade agreement with Vietnam and meet Chinese President Xi Jinping on Monday at the G20 summit in Florida. Outcomes from US-China talks are closely watched for Asian trade flows and Australian commodity demand.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html"
+    },
+    {
+      "headline": "Canada and India agree broad bilateral trade pact.",
+      "summary": "Canadian Prime Minister Mark Carney announced the completion of trade negotiations with India that will eliminate or reduce tariffs on 95% of bilateral trade alongside farm tariff concessions and investment pledges. Major bilateral agreements underscore shifting global trade alignments.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions.html"
+    }
+  ],
+  "coming_up": "US PPI and Core PPI figures are due on Wednesday 16 December at 00:30 AEDT, followed by US retail sales on Thursday 17 December at 00:30 AEDT and Australian employment and unemployment data at 11:30 AEDT. The European Central Bank delivers its policy rate decision on Friday 18 December at 00:15 AEDT (forecast 2.90%, prior 2.65%) ahead of its press conference at 00:45 AEDT, while markets will also monitor Monday's G20 summit talks between US President Donald Trump and Chinese President Xi Jinping."
+}

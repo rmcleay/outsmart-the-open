@@ -1,12 +1,32 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T07:15:10+11:00",
+  "updated_at": "2026-12-14T08:00:18+11:00",
   "briefs": [
     {
       "date": "2026-12-14",
-      "status": "delayed",
-      "delayed_reason": "Market feeds still reflected 2026-12-10 rather than the 2026-12-11 US close.",
-      "retry_at": "2026-12-14T08:00:00+11:00"
+      "status": "published",
+      "published_at": "2026-12-14T08:00:18+11:00",
+      "implied_open_pct": 0.35,
+      "implied_open_points": 31.1,
+      "scoreboard": {
+        "sp500": 7066.17,
+        "nasdaq": 23587.96,
+        "dow": 48993.88,
+        "vix": 23.24,
+        "us10y": 4.89,
+        "audusd": 0.6518,
+        "brent": 84.77,
+        "gold": 3730.06,
+        "iron_ore": 89.75
+      },
+      "headlines": [
+        "Three oil tankers hit mines in Strait of Hormuz.",
+        "US annual inflation holds at 3.7% in November.",
+        "Fed turns more hawkish amid inflation spillover effects.",
+        "Market gauges signal strain under tighter Fed policy.",
+        "Trump set to meet Xi and sign Vietnam deal at G20.",
+        "Canada and India agree broad bilateral trade pact."
+      ]
     },
     {
       "date": "2026-12-11",
