@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-15",
+  "status": "published",
+  "published_at": "2026-12-15T08:20:26+11:00",
+  "session_covered": "US and European sessions of Monday 14 December",
+  "intro": "This brief covers the US and European sessions of Monday 14 December ahead of Tuesday's ASX open. Data providers differed slightly on Brent crude and iron ore levels, while SPI 200 futures figures use the midpoint of reported ranges from CNBC and TradingView.",
+  "scoreboard": [
+    {
+      "key": "sp500",
+      "name": "S&P 500",
+      "value": 6984.58,
+      "unit": "pts",
+      "change": -1.15,
+      "change_unit": "%"
+    },
+    {
+      "key": "nasdaq",
+      "name": "NASDAQ Composite",
+      "value": 23308.75,
+      "unit": "pts",
+      "change": -1.18,
+      "change_unit": "%"
+    },
+    {
+      "key": "dow",
+      "name": "Dow Jones Industrial Average",
+      "value": 48499.55,
+      "unit": "pts",
+      "change": -1.01,
+      "change_unit": "%"
+    },
+    {
+      "key": "vix",
+      "name": "VIX",
+      "value": 24.61,
+      "unit": "pts",
+      "change": 5.85,
+      "change_unit": "%"
+    },
+    {
+      "key": "us10y",
+      "name": "US 10-year Treasury yield",
+      "value": 4.85,
+      "unit": "%",
+      "change": -3.2,
+      "change_unit": "bp"
+    },
+    {
+      "key": "audusd",
+      "name": "AUD/USD",
+      "value": 0.6454,
+      "unit": "US$",
+      "change": -1.05,
+      "change_unit": "%"
+    },
+    {
+      "key": "brent",
+      "name": "Brent crude",
+      "value": 84.85,
+      "unit": "US$/bbl",
+      "change": 0.09,
+      "change_unit": "%"
+    },
+    {
+      "key": "gold",
+      "name": "Spot gold",
+      "value": 3661.98,
+      "unit": "US$/oz",
+      "change": -1.82,
+      "change_unit": "%"
+    },
+    {
+      "key": "iron_ore",
+      "name": "Iron ore (62% Fe, CFR China)",
+      "value": 88.75,
+      "unit": "US$/t",
+      "change": 0.11,
+      "change_unit": "%"
+    }
+  ],
+  "footnotes": [
+    "Brent crude: CNBC US$84.85/bbl (+0.09%) shown; TradingView US$85.49/bbl (+0.85%).",
+    "Iron ore (62% Fe, CFR China): TradingView (SGX) US$88.75/t (+0.11%) shown; TradingView US$90.39/t (-0.65%).",
+    "SPI 200 futures: sources agreed on direction but differed on level (range 8,833-8,881 (-0.53% to +0.00% across CNBC, TradingView)); midpoint used."
+  ],
+  "setup": {
+    "spi_level": 8857.0,
+    "spi_change_pct": -0.27,
+    "implied_open": 8841.8,
+    "implied_open_points": -23.9,
+    "implied_open_pct": -0.27,
+    "prior_close": 8865.7,
+    "prior_close_change_pct": null,
+    "approximate": true,
+    "summary": "SPI 200 futures are at 8,857, down 0.27% (range 8,833-8,881 (-0.53% to +0.00% across CNBC, TradingView)). Applied to the prior ASX 200 cash close of 8,865.7, that implies an open near 8,841.8, down about 23.9 points (-0.27%)."
+  },
+  "local_events": [
+    "RBA Assistant Governor Kent speaks at 09:30 AEDT",
+    "Westpac Consumer Sentiment at 10:30 AEDT (prior -2.7%)"
+  ],
+  "what_moved": "US equities fell broadly overnight, with the S&P 500 dropping 1.15% and the NASDAQ Composite losing 1.18% after St. Louis Federal Reserve President Alberto Musalem flagged the prospect of further interest rate hikes to tame inflation. Technology and mega-cap sentiment was also weighed down by fresh US-China semiconductor export control tensions and warnings from JPMorgan Chase that AI infrastructure spending could hit a ceiling next year. Defensive Utilities (+0.81%) and Consumer Discretionary (+0.14%) were the only S&P 500 sectors to finish higher, while Communication Services (-1.92%), Information Technology (-1.85%), and Materials (-1.52%) lagged the broader market.",
+  "news": [
+    {
+      "headline": "St. Louis Fed's Musalem flags further rate hikes.",
+      "summary": "St. Louis Federal Reserve President Alberto Musalem struck a hawkish tone on Monday, saying he sees a few more interest rate hikes ahead to bring inflation under control.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
+    },
+    {
+      "headline": "US senators push to halt Nvidia AI chip exports to China and Southeast Asia.",
+      "summary": "A bipartisan group of four US senators called for an immediate end to export licences that allow Nvidia to sell AI chips and server systems to China and Southeast Asia.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36"
+    },
+    {
+      "headline": "ASML export curbs dispute heads to G20 summit.",
+      "summary": "Dutch Prime Minister Rob Jetten plans to press US President Donald Trump at the G20 in Miami over proposed US restrictions that would affect semiconductor equipment maker ASML's sales to China.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html"
+    },
+    {
+      "headline": "India's November retail inflation rises to 6.17%.",
+      "summary": "Indian retail inflation accelerated for a 13th consecutive month to 6.17% in November on a 9.04% jump in food prices, undershooting economists' 6.30% forecast days after the central bank raised rates by 50 basis points.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html"
+    },
+    {
+      "headline": "AI infrastructure spending could plateau next year, says JPMorgan.",
+      "summary": "JPMorgan Chase global M&A chief Charlie Bouckaert said AI infrastructure spending will likely reach maximum velocity in 2027 before hitting a ceiling as constraints set in.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html"
+    },
+    {
+      "headline": "Fed leadership faces scrutiny over Lisa Cook case.",
+      "summary": "The ongoing White House legal dispute involving Federal Reserve Governor Lisa Cook is emerging as a key central bank governance test for Kevin Warsh.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html"
+    },
+    {
+      "headline": "Stellantis idles North American plants to trim inventories.",
+      "summary": "Automaker Stellantis plans to temporarily halt production at North American assembly plants for varying periods to reduce inventories and cut costs.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html"
+    }
+  ],
+  "coming_up": "Offshore attention turns to US wholesale inflation with PPI due at 00:30 AEDT on Wednesday 16 December, followed by US retail sales at 00:30 AEDT on Thursday 17 December and the European Central Bank policy decision at 00:15 AEDT on Friday 18 December. Locally, Australian employment change and unemployment rate data are scheduled for 11:30 AEDT on Thursday 17 December."
+}
