@@ -1,7 +1,33 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T08:20:26+11:00",
+  "updated_at": "2026-12-16T08:20:00+11:00",
   "briefs": [
+    {
+      "date": "2026-12-16",
+      "status": "published",
+      "published_at": "2026-12-16T08:20:00+11:00",
+      "implied_open_pct": -0.48,
+      "implied_open_points": -42.4,
+      "scoreboard": {
+        "sp500": 6893.46,
+        "nasdaq": 23106.43,
+        "dow": 47713.51,
+        "vix": 25.4,
+        "us10y": 4.83,
+        "audusd": 0.6436,
+        "brent": 83.16,
+        "gold": 3708.89,
+        "iron_ore": 90.39
+      },
+      "headlines": [
+        "Wall Street slides as Nvidia weakness wipes out 2026 gains for Dow and Nasdaq.",
+        "New York Fed President Williams signals more rate hikes ahead.",
+        "Nasdaq-100 forms first death cross since April 2025.",
+        "Fuel prices ease despite ongoing Middle East tanker attacks.",
+        "India inflation rises to 6.17% in November, pointing to potential rate hikes.",
+        "Oracle jumps 10% on earnings momentum, bucking broader tech slump."
+      ]
+    },
     {
       "date": "2026-12-15",
       "status": "published",
