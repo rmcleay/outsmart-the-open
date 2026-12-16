@@ -1,7 +1,34 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T08:20:00+11:00",
+  "updated_at": "2026-12-17T08:20:02+11:00",
   "briefs": [
+    {
+      "date": "2026-12-17",
+      "status": "published",
+      "published_at": "2026-12-17T08:20:02+11:00",
+      "implied_open_pct": 0.04,
+      "implied_open_points": 3.5,
+      "scoreboard": {
+        "sp500": 6974.08,
+        "nasdaq": 23448.5,
+        "dow": 47916.42,
+        "vix": 23.77,
+        "us10y": 4.9,
+        "audusd": 0.6386,
+        "brent": 86.65,
+        "gold": 3657.66,
+        "iron_ore": 89.83
+      },
+      "headlines": [
+        "Wall Street rebounds as tech rally snaps Dow's five-day slide.",
+        "US bank stocks enter bear market after record 12-day losing streak.",
+        "Bond-market credit spreads widen on economic slowdown concerns.",
+        "ASX drops on bank selling as AMP tips mild recession and four rate cuts.",
+        "India's November retail inflation rises to 6.17%.",
+        "Senate hearing on Nvidia chip oversight poses policy risk for markets.",
+        "US Democrats outline AI regulation framework ahead of January Congress shift."
+      ]
+    },
     {
       "date": "2026-12-16",
       "status": "published",
