@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-18",
+  "status": "published",
+  "published_at": "2026-12-18T08:20:13+11:00",
+  "session_covered": "US and European sessions of Thursday 17 December",
+  "intro": "This brief covers the US and European sessions of Thursday 17 December. Note that Brent crude and 62% Fe iron ore figures reflect TradingView quotes, which differ slightly from alternative CNBC and SGX feeds.",
+  "scoreboard": [
+    {
+      "key": "sp500",
+      "name": "S&P 500",
+      "value": 7196.6,
+      "unit": "pts",
+      "change": 3.19,
+      "change_unit": "%"
+    },
+    {
+      "key": "nasdaq",
+      "name": "NASDAQ Composite",
+      "value": 24420.17,
+      "unit": "pts",
+      "change": 4.14,
+      "change_unit": "%"
+    },
+    {
+      "key": "dow",
+      "name": "Dow Jones Industrial Average",
+      "value": 48973.79,
+      "unit": "pts",
+      "change": 2.21,
+      "change_unit": "%"
+    },
+    {
+      "key": "vix",
+      "name": "VIX",
+      "value": 20.38,
+      "unit": "pts",
+      "change": -14.26,
+      "change_unit": "%"
+    },
+    {
+      "key": "us10y",
+      "name": "US 10-year Treasury yield",
+      "value": 4.99,
+      "unit": "%",
+      "change": 9.2,
+      "change_unit": "bp"
+    },
+    {
+      "key": "audusd",
+      "name": "AUD/USD",
+      "value": 0.645,
+      "unit": "US$",
+      "change": 0.99,
+      "change_unit": "%"
+    },
+    {
+      "key": "brent",
+      "name": "Brent crude",
+      "value": 89.66,
+      "unit": "US$/bbl",
+      "change": 4.04,
+      "change_unit": "%"
+    },
+    {
+      "key": "gold",
+      "name": "Spot gold",
+      "value": 3700.25,
+      "unit": "US$/oz",
+      "change": 1.14,
+      "change_unit": "%"
+    },
+    {
+      "key": "iron_ore",
+      "name": "Iron ore (62% Fe, CFR China)",
+      "value": 89.55,
+      "unit": "US$/t",
+      "change": -0.31,
+      "change_unit": "%"
+    }
+  ],
+  "footnotes": [
+    "Brent crude: TradingView US$89.66/bbl (+4.04%) shown; CNBC US$89.52/bbl (+3.88%).",
+    "Iron ore (62% Fe, CFR China): TradingView US$89.55/t (-0.31%) shown; TradingView (SGX) US$88.80/t (-0.17%)."
+  ],
+  "setup": {
+    "spi_level": 8795.0,
+    "spi_change_pct": 0.83,
+    "implied_open": 8796.8,
+    "implied_open_points": 72.4,
+    "implied_open_pct": 0.83,
+    "prior_close": 8724.4,
+    "prior_close_change_pct": null,
+    "approximate": false,
+    "summary": "SPI 200 futures are at 8,795, up 0.83% (CNBC and TradingView agree). Applied to the prior ASX 200 cash close of 8,724.4, that implies an open near 8,796.8, up about 72.4 points (+0.83%)."
+  },
+  "local_events": [
+    "Japan BOJ Policy Rate decision and Monetary Policy Statement at 14:30 AEDT (forecast <1.50%, prior <1.25%)",
+    "Japan BOJ Press Conference at 17:30 AEDT"
+  ],
+  "what_moved": "US equities rallied sharply overnight, with the S&P 500 climbing 3.19%, the NASDAQ Composite advancing 4.14%, and the Dow Jones Industrial Average gaining 2.21% after Micron beat earnings expectations as revenue more than quadrupled on artificial intelligence demand. Brent crude jumped 4.04% to US$89.66/bbl after Iran escalated attacks on Middle East tankers, while US 10-year Treasury yields rose 9.2 bp to 4.99% as the European Central Bank followed the Federal Reserve with a rate hike after a surprise Bank of England hold. All 11 S&P 500 sectors finished higher, led by Information Technology (+5.71%) and Energy (+2.62%), while Consumer Staples (+0.34%) and Health Care (+0.83%) lagged.",
+  "news": [
+    {
+      "headline": "ECB raises rates following Fed hike while Bank of England holds.",
+      "summary": "The European Central Bank followed the Federal Reserve with a rate hike after a surprise hold from the Bank of England. In updated staff projections, the ECB forecast inflation to average 3.1% in 2026 and 2027 and not return to its 2% target until 2029.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+    },
+    {
+      "headline": "Brent crude jumps 4% as Iran escalates Middle East tanker attacks.",
+      "summary": "Brent crude futures gained 4% to settle at US$89.66 a barrel and WTI rose 4% to US$81.51 after at least five tankers came under attack in the Persian Gulf and Strait of Hormuz over the past day. The escalating maritime disruptions have intensified supply risks across energy markets.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
+    },
+    {
+      "headline": "Micron revenue more than quadruples on AI memory demand.",
+      "summary": "Micron beat quarterly earnings estimates as revenue more than quadrupled amid surging artificial intelligence demand and higher memory prices. The result fuelled broad gains across US semiconductor and technology shares.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+    },
+    {
+      "headline": "Chicago Fed's Goolsbee warns AI poses an inflation threat.",
+      "summary": "Federal Reserve policymaker Austan Goolsbee warned that artificial intelligence investment is creating a dangerous inflation risk. He noted that while price pressures from energy and tariffs show growing signs of easing, AI-driven demand remains an inflationary concern.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
+    },
+    {
+      "headline": "AI investment boom drives record pace of US import cost inflation.",
+      "summary": "The historic artificial intelligence investment boom is pushing up the cost of critical US imports at the fastest pace on record. This import price pressure adds to existing inflation stemming from 2025 tariffs and the earlier oil spike.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416"
+    },
+    {
+      "headline": "Singapore non-oil export growth slows sharply in November.",
+      "summary": "Singapore's non-oil domestic exports rose 28.3% year on year in November, down from 79.8% in October and well below economists' median forecast of 51.1%. Enterprise Singapore attributed the deceleration primarily to slower non-electronics shipments.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html"
+    },
+    {
+      "headline": "US Commerce Secretary faces Senate scrutiny over China chip controls.",
+      "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee to defend his department's pace in restricting Nvidia AI chip sales to Megaspeed. The hearing highlighted ongoing US legislative scrutiny over semiconductor export controls to China.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"
+    }
+  ],
+  "coming_up": "Following the European Central Bank's 00:15 AEDT rate hike and 00:45 AEDT press conference overnight, attention turns to the Bank of Japan's policy rate decision and monetary policy statement today, Friday 18 December 2026, at 14:30 AEDT (forecast <1.50%, prior <1.25%). A Bank of Japan press conference follows at 17:30 AEDT."
+}
