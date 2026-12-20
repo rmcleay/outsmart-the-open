@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-21",
+  "status": "published",
+  "published_at": "2026-12-21T08:00:15+11:00",
+  "session_covered": "US and European sessions of Friday 18 December",
+  "intro": "This edition covers the US and European sessions of Friday 18 December. Note minor provider variances in the scoreboard: AUD/USD uses CNBC at US$0.6454 (-0.09%) rather than TradingView at US$0.6462 (+0.21%), and iron ore (62% Fe, CFR China) reflects TradingView SGX at US$88.50/t (-0.34%) versus TradingView at US$89.51/t (-0.12%).",
+  "scoreboard": [
+    {
+      "key": "sp500",
+      "name": "S&P 500",
+      "value": 7301.33,
+      "unit": "pts",
+      "change": 1.46,
+      "change_unit": "%"
+    },
+    {
+      "key": "nasdaq",
+      "name": "NASDAQ Composite",
+      "value": 24888.18,
+      "unit": "pts",
+      "change": 1.92,
+      "change_unit": "%"
+    },
+    {
+      "key": "dow",
+      "name": "Dow Jones Industrial Average",
+      "value": 49574.63,
+      "unit": "pts",
+      "change": 1.23,
+      "change_unit": "%"
+    },
+    {
+      "key": "vix",
+      "name": "VIX",
+      "value": 17.39,
+      "unit": "pts",
+      "change": -14.67,
+      "change_unit": "%"
+    },
+    {
+      "key": "us10y",
+      "name": "US 10-year Treasury yield",
+      "value": 4.99,
+      "unit": "%",
+      "change": 1.4,
+      "change_unit": "bp"
+    },
+    {
+      "key": "audusd",
+      "name": "AUD/USD",
+      "value": 0.6454,
+      "unit": "US$",
+      "change": -0.09,
+      "change_unit": "%"
+    },
+    {
+      "key": "brent",
+      "name": "Brent crude",
+      "value": 90.02,
+      "unit": "US$/bbl",
+      "change": null,
+      "change_unit": "%"
+    },
+    {
+      "key": "gold",
+      "name": "Spot gold",
+      "value": 3657.2,
+      "unit": "US$/oz",
+      "change": null,
+      "change_unit": "%"
+    },
+    {
+      "key": "iron_ore",
+      "name": "Iron ore (62% Fe, CFR China)",
+      "value": 88.5,
+      "unit": "US$/t",
+      "change": -0.34,
+      "change_unit": "%"
+    }
+  ],
+  "footnotes": [
+    "AUD/USD: CNBC US$0.6454 (-0.09%) shown; TradingView US$0.6462 (+0.21%).",
+    "Iron ore (62% Fe, CFR China): TradingView (SGX) US$88.50/t (-0.34%) shown; TradingView US$89.51/t (-0.12%)."
+  ],
+  "setup": {
+    "spi_level": 8826.0,
+    "spi_change_pct": 0.54,
+    "implied_open": 8835.8,
+    "implied_open_points": 47.5,
+    "implied_open_pct": 0.54,
+    "prior_close": 8788.3,
+    "prior_close_change_pct": null,
+    "approximate": false,
+    "summary": "SPI 200 futures are at 8,826, up 0.54% (CNBC and TradingView agree). Applied to the prior ASX 200 cash close of 8,788.3, that implies an open near 8,835.8, up about 47.5 points (+0.54%)."
+  },
+  "local_events": [
+    "Private Sector Credit (m/m) at 11:30 AEDT (forecast 0.4%, prior 0.4%)"
+  ],
+  "what_moved": "Global equities staged a broad-based rebound on Friday, with the S&P 500 climbing 1.46% to pull out of correction territory alongside a 1.92% gain in the NASDAQ Composite and a 1.13% rise in the STOXX 600, while the VIX fell 14.67% to 17.39. US 10-year Treasury yields edged up 1.4 bp to 4.99% as markets digested the week's central bank rate decisions. All 11 S&P 500 sectors closed higher, led by Communication Services (+2.58%), Energy (+2.32%), and Consumer Discretionary (+2.00%), while defensive groups trailed with Health Care (+0.13%), Real Estate (+0.20%), and Utilities (+0.59%) at the bottom.",
+  "news": [
+    {
+      "headline": "ECB follows Fed with rate hike after UK holds.",
+      "summary": "The European Central Bank raised interest rates following the Federal Reserve's latest hike, contrasting with a surprise hold from the Bank of England. Updated ECB staff projections put inflation averaging 3.1% across 2026 and 2027, delaying a return to the 2% target until 2029.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+    },
+    {
+      "headline": "Holiday-shortened US week brings key inflation and labour data.",
+      "summary": "Investors face a shortened US trading week highlighted by the Federal Reserve's preferred inflation gauge, the Core PCE Price Index. Updates on the US housing and labour markets will also shape rate expectations heading into year-end.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html"
+    },
+    {
+      "headline": "US Senate passes AI chip export control bills.",
+      "summary": "The US Senate approved legislation incorporating the AI Overwatch Act, Chip Security Act, and MATCH Act amid scrutiny over semiconductor shipments to China, sending the package to the House. Tighter export controls remain a central regulatory risk for global semiconductor and mega-cap technology indices.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+    },
+    {
+      "headline": "Middle East pipeline expansions to cut Strait of Hormuz reliance.",
+      "summary": "Planned Middle East oil pipeline expansions are set to reduce regional dependence on the Strait of Hormuz in 2027. Greater export route diversification could ease long-term supply chokepoint risks for global crude markets.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html"
+    },
+    {
+      "headline": "US stocks exit correction territory amid contrarian caution.",
+      "summary": "Friday's rally lifted major US equity benchmarks back out of technical correction territory. However, some contrarian market analysts argue the broader underlying trend remains downward.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4"
+    },
+    {
+      "headline": "Israeli political tensions escalate amid violent Tel Aviv protests.",
+      "summary": "Israeli opposition leader Benjamin Netanyahu called for the toppling of Eisenkot's government as demonstrations in Tel Aviv turned violent, injuring six police officers. Ongoing domestic instability adds to broader geopolitical risk in the Middle East.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/20/netanyahu-calls-for-toppling-of-eisenkots-government-amid-protests.html"
+    },
+    {
+      "headline": "Westpac NZ climate lending policy flags property risks for Australia.",
+      "summary": "Westpac NZ's new climate-risk lending disclosures underscore how rising physical climate and insurance pressures are feeding into bank mortgage policies. Experts note the move signals similar structural risks facing Australian home owners and property lenders.",
+      "source": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-21/westpac-nz-anounces-climate-risk-lending-information/107483976"
+    }
+  ],
+  "coming_up": "During a holiday-shortened US trading week featuring housing and labour updates, the next high-impact macro releases arrive on Thursday 24 December 2026 at 00:30 AEDT with the US Core PCE Price Index m/m (forecast 0.2%, previous 0.3%) and US Final GDP q/q (forecast 4.3%, previous 4.3%)."
+}
