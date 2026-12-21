@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-22",
+  "status": "published",
+  "published_at": "2026-12-22T08:20:22+11:00",
+  "session_covered": "US and European sessions of Monday 21 December",
+  "intro": "This brief covers the US and European sessions of Monday 21 December. For iron ore (62% Fe, CFR China), the TradingView quote of US$89.51/t (-0.12%) is shown, compared with US$88.30/t (0.00%) on TradingView (SGX).",
+  "scoreboard": [
+    {
+      "key": "sp500",
+      "name": "S&P 500",
+      "value": 7349.16,
+      "unit": "pts",
+      "change": 0.66,
+      "change_unit": "%"
+    },
+    {
+      "key": "nasdaq",
+      "name": "NASDAQ Composite",
+      "value": 25017.28,
+      "unit": "pts",
+      "change": 0.52,
+      "change_unit": "%"
+    },
+    {
+      "key": "dow",
+      "name": "Dow Jones Industrial Average",
+      "value": 49799.83,
+      "unit": "pts",
+      "change": 0.45,
+      "change_unit": "%"
+    },
+    {
+      "key": "vix",
+      "name": "VIX",
+      "value": 16.99,
+      "unit": "pts",
+      "change": -2.36,
+      "change_unit": "%"
+    },
+    {
+      "key": "us10y",
+      "name": "US 10-year Treasury yield",
+      "value": 5.02,
+      "unit": "%",
+      "change": 3.1,
+      "change_unit": "bp"
+    },
+    {
+      "key": "audusd",
+      "name": "AUD/USD",
+      "value": 0.6489,
+      "unit": "US$",
+      "change": 0.45,
+      "change_unit": "%"
+    },
+    {
+      "key": "brent",
+      "name": "Brent crude",
+      "value": 90.69,
+      "unit": "US$/bbl",
+      "change": 0.74,
+      "change_unit": "%"
+    },
+    {
+      "key": "gold",
+      "name": "Spot gold",
+      "value": 3619.35,
+      "unit": "US$/oz",
+      "change": -1.05,
+      "change_unit": "%"
+    },
+    {
+      "key": "iron_ore",
+      "name": "Iron ore (62% Fe, CFR China)",
+      "value": 89.51,
+      "unit": "US$/t",
+      "change": -0.12,
+      "change_unit": "%"
+    }
+  ],
+  "footnotes": [
+    "Iron ore (62% Fe, CFR China): TradingView US$89.51/t (-0.12%) shown; TradingView (SGX) US$88.30/t (0.00%)."
+  ],
+  "setup": {
+    "spi_level": 8891.0,
+    "spi_change_pct": 0.27,
+    "implied_open": 8899.3,
+    "implied_open_points": 24.0,
+    "implied_open_pct": 0.27,
+    "prior_close": 8875.3,
+    "prior_close_change_pct": null,
+    "approximate": false,
+    "summary": "SPI 200 futures are at 8,891, up 0.27% (CNBC and TradingView agree). Applied to the prior ASX 200 cash close of 8,875.3, that implies an open near 8,899.3, up about 24.0 points (+0.27%)."
+  },
+  "local_events": [
+    "Monetary Policy Meeting Minutes at 11:30 AEDT"
+  ],
+  "what_moved": "US equities advanced for a fourth consecutive session at the start of a holiday-shortened week, supported by technology and AI-related gains even as the 10-year US Treasury yield climbed 3.1 bp to 5.02% ahead of upcoming inflation data. Communication Services (+1.09%) and Energy (+0.82%) led S&P 500 sectors, aided by Alphabet product announcements and firmer Brent crude (+0.74%). Consumer Staples (-2.11%) and Real Estate (-0.81%) were the weakest sectors as higher bond yields weighed on rate-sensitive and defensive stocks.",
+  "news": [
+    {
+      "headline": "Wall Street extends rally to four sessions.",
+      "summary": "The S&P 500 (+0.66%) and Nasdaq (+0.52%) rose for a fourth straight trading day as technology shares extended their momentum into a holiday-shortened week.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
+    },
+    {
+      "headline": "US 10-year Treasury yield climbs back above 5%.",
+      "summary": "Benchmark US Treasury yields pushed higher on Monday, reaching 5.02%, as bond investors positioned ahead of key US inflation data later in the week.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+    },
+    {
+      "headline": "China warns of retaliation over US chip export bills.",
+      "summary": "Beijing pledged resolute measures as the US House prepares to vote on three bills that would significantly tighten AI chip export restrictions affecting China and several US allies.",
+      "source": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-22/china-nvidia-us-ai-chips-house-senate-laws/107526340"
+    },
+    {
+      "headline": "Anthropic set to enter the Nasdaq-100 index.",
+      "summary": "AI firm Anthropic will join the Nasdaq-100 after Friday's market close, giving passive index fund and ETF investors automatic exposure to the stock.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html"
+    },
+    {
+      "headline": "Alphabet rallies on rapid AI product launches.",
+      "summary": "Shares in Google parent Alphabet gained ground following the rollout of Gemini Agent and new AI models, helping lift the broader Communication Services sector.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c"
+    },
+    {
+      "headline": "Seasonal spending data signals cautious US consumers.",
+      "summary": "Year-end US retail indicators, including late-season Christmas tree sales, point to more selective consumer spending heading into the close of 2026.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html"
+    },
+    {
+      "headline": "ASX 200 starts week with broad 1% gain.",
+      "summary": "Australian shares posted a broad-based 1% advance on Monday while local strategists debated domestic growth risks heading into 2027.",
+      "source": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"
+    }
+  ],
+  "coming_up": "The next major offshore macro releases are the US Core PCE Price Index (m/m) and US Final GDP (q/q), both scheduled for Thursday 24 December 2026 at 00:30 AEDT."
+}

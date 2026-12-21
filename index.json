@@ -1,7 +1,34 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:00:15+11:00",
+  "updated_at": "2026-12-22T08:20:22+11:00",
   "briefs": [
+    {
+      "date": "2026-12-22",
+      "status": "published",
+      "published_at": "2026-12-22T08:20:22+11:00",
+      "implied_open_pct": 0.27,
+      "implied_open_points": 24.0,
+      "scoreboard": {
+        "sp500": 7349.16,
+        "nasdaq": 25017.28,
+        "dow": 49799.83,
+        "vix": 16.99,
+        "us10y": 5.02,
+        "audusd": 0.6489,
+        "brent": 90.69,
+        "gold": 3619.35,
+        "iron_ore": 89.51
+      },
+      "headlines": [
+        "Wall Street extends rally to four sessions.",
+        "US 10-year Treasury yield climbs back above 5%.",
+        "China warns of retaliation over US chip export bills.",
+        "Anthropic set to enter the Nasdaq-100 index.",
+        "Alphabet rallies on rapid AI product launches.",
+        "Seasonal spending data signals cautious US consumers.",
+        "ASX 200 starts week with broad 1% gain."
+      ]
+    },
     {
       "date": "2026-12-21",
       "status": "published",
