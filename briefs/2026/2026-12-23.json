@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-23",
+  "status": "published",
+  "published_at": "2026-12-23T08:20:25+11:00",
+  "session_covered": "US and European sessions of Tuesday 22 December",
+  "intro": "This brief covers the US and European sessions of Tuesday 22 December. For iron ore (62% Fe, CFR China), TradingView's US$89.16/t (-0.39%) figure is shown, compared with US$88.35/t (+0.27%) on TradingView (SGX).",
+  "scoreboard": [
+    {
+      "key": "sp500",
+      "name": "S&P 500",
+      "value": 7318.07,
+      "unit": "pts",
+      "change": -0.42,
+      "change_unit": "%"
+    },
+    {
+      "key": "nasdaq",
+      "name": "NASDAQ Composite",
+      "value": 24745.98,
+      "unit": "pts",
+      "change": -1.08,
+      "change_unit": "%"
+    },
+    {
+      "key": "dow",
+      "name": "Dow Jones Industrial Average",
+      "value": 49781.23,
+      "unit": "pts",
+      "change": -0.04,
+      "change_unit": "%"
+    },
+    {
+      "key": "vix",
+      "name": "VIX",
+      "value": 17.34,
+      "unit": "pts",
+      "change": 2.06,
+      "change_unit": "%"
+    },
+    {
+      "key": "us10y",
+      "name": "US 10-year Treasury yield",
+      "value": 5.01,
+      "unit": "%",
+      "change": 0.2,
+      "change_unit": "bp"
+    },
+    {
+      "key": "audusd",
+      "name": "AUD/USD",
+      "value": 0.6502,
+      "unit": "US$",
+      "change": 0.2,
+      "change_unit": "%"
+    },
+    {
+      "key": "brent",
+      "name": "Brent crude",
+      "value": 93.9,
+      "unit": "US$/bbl",
+      "change": 3.63,
+      "change_unit": "%"
+    },
+    {
+      "key": "gold",
+      "name": "Spot gold",
+      "value": 3599.6,
+      "unit": "US$/oz",
+      "change": -0.5,
+      "change_unit": "%"
+    },
+    {
+      "key": "iron_ore",
+      "name": "Iron ore (62% Fe, CFR China)",
+      "value": 89.16,
+      "unit": "US$/t",
+      "change": -0.39,
+      "change_unit": "%"
+    }
+  ],
+  "footnotes": [
+    "Iron ore (62% Fe, CFR China): TradingView US$89.16/t (-0.39%) shown; TradingView (SGX) US$88.35/t (+0.27%)."
+  ],
+  "setup": {
+    "spi_level": 8915.0,
+    "spi_change_pct": 0.44,
+    "implied_open": 8929.7,
+    "implied_open_points": 39.1,
+    "implied_open_pct": 0.44,
+    "prior_close": 8890.6,
+    "prior_close_change_pct": null,
+    "approximate": false,
+    "summary": "SPI 200 futures are at 8,915, up 0.44% (CNBC and TradingView agree). Applied to the prior ASX 200 cash close of 8,890.6, that implies an open near 8,929.7, up about 39.1 points (+0.44%)."
+  },
+  "local_events": [
+    "No major scheduled Australian macro releases flagged on today's calendar."
+  ],
+  "what_moved": "US equities snapped a four-day winning streak as semiconductor stocks sold off following US legislation tightening AI chip export controls to China and an S&P credit rating downgrade for Nvidia, pulling the NASDAQ Composite down 1.08% and the S&P 500 down 0.42% while the Dow Jones Industrial Average finished flat (-0.04%). Nine of eleven S&P 500 sectors still ended higher, supported by a 3.63% rise in Brent crude to US$93.90/bbl. Energy (+1.49%) led the gains ahead of Communication Services (+0.87%), while Information Technology (-2.28%) and Industrials (-0.19%) were the only sectors to finish lower.",
+  "news": [
+    {
+      "headline": "Semiconductor selloff ends four-day Nasdaq rally.",
+      "summary": "The NASDAQ Composite fell 1.08% as chipmakers retreated on export restriction concerns, with the VanEck Semiconductor ETF dropping 4% and dragging on the broader S&P 500. Major constituents including Advanced Micro Devices, Intel, Broadcom, Micron Technology and Qualcomm all finished lower.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+    },
+    {
+      "headline": "US Congress passes legislation tightening AI chip export controls.",
+      "summary": "US lawmakers approved the Match Act to restrict foreign adversaries from accessing advanced American semiconductors following recent hearings on Nvidia. The move raises potential trade retaliation risks heading into 2027.",
+      "source": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-22/china-nvidia-us-ai-chips-house-senate-laws/107526340"
+    },
+    {
+      "headline": "S&P cuts Nvidia credit rating on export and governance risks.",
+      "summary": "S&P downgraded Nvidia's credit rating, citing potential export-control violations, ongoing investigations and a lack of executive oversight. The agency noted that while the chipmaker's financial fundamentals remain strong, compliance uncertainties pose downside credit risks.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+    },
+    {
+      "headline": "US 10-year Treasury yield holds above 5% ahead of inflation data.",
+      "summary": "The US 10-year Treasury yield edged up 0.2 basis points to 5.01% in quiet holiday-week trading. Fixed-income investors are awaiting Thursday's US Core PCE inflation reading for further direction on interest rates.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
+    },
+    {
+      "headline": "RBA minutes highlight uncertainty for the 2027 outlook.",
+      "summary": "Minutes from the Reserve Bank of Australia's December policy meeting showed board members are hopeful higher interest rates are working to curb inflation. However, policymakers cautioned that significant economic uncertainty remains for 2027.",
+      "source": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
+    },
+    {
+      "headline": "China's record-low bond yields deepen stagnation concerns.",
+      "summary": "Chinese government bond yields have fallen to record lows as cautious households favour saving over spending and businesses remain reluctant to borrow. The shift of excess liquidity into sovereign debt has fuelled comparisons with Japan's prolonged period of economic stagnation.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
+    }
+  ],
+  "coming_up": "The next major scheduled macro releases arrive on Thursday 24 December 2026 at 00:30 AEDT, when the US publishes the monthly Core PCE Price Index (forecast 0.2%, prior 0.3%) alongside final quarterly GDP (forecast and prior 4.3%)."
+}

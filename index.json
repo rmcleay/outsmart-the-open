@@ -1,7 +1,33 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T08:20:22+11:00",
+  "updated_at": "2026-12-23T08:20:25+11:00",
   "briefs": [
+    {
+      "date": "2026-12-23",
+      "status": "published",
+      "published_at": "2026-12-23T08:20:25+11:00",
+      "implied_open_pct": 0.44,
+      "implied_open_points": 39.1,
+      "scoreboard": {
+        "sp500": 7318.07,
+        "nasdaq": 24745.98,
+        "dow": 49781.23,
+        "vix": 17.34,
+        "us10y": 5.01,
+        "audusd": 0.6502,
+        "brent": 93.9,
+        "gold": 3599.6,
+        "iron_ore": 89.16
+      },
+      "headlines": [
+        "Semiconductor selloff ends four-day Nasdaq rally.",
+        "US Congress passes legislation tightening AI chip export controls.",
+        "S&P cuts Nvidia credit rating on export and governance risks.",
+        "US 10-year Treasury yield holds above 5% ahead of inflation data.",
+        "RBA minutes highlight uncertainty for the 2027 outlook.",
+        "China's record-low bond yields deepen stagnation concerns."
+      ]
+    },
     {
       "date": "2026-12-22",
       "status": "published",
