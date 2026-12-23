@@ -1,7 +1,33 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T08:20:25+11:00",
+  "updated_at": "2026-12-24T08:20:25+11:00",
   "briefs": [
+    {
+      "date": "2026-12-24",
+      "status": "published",
+      "published_at": "2026-12-24T08:20:25+11:00",
+      "implied_open_pct": 0.75,
+      "implied_open_points": 67.3,
+      "scoreboard": {
+        "sp500": 7378.44,
+        "nasdaq": 25028.96,
+        "dow": 50106.46,
+        "vix": 15.68,
+        "us10y": 5.02,
+        "audusd": 0.6506,
+        "brent": 90.51,
+        "gold": 3621.09,
+        "iron_ore": 89.0
+      },
+      "headlines": [
+        "Wall Street advances as Dow tops 50,000 on US-China truce.",
+        "US core PCE inflation accelerates to three-year high.",
+        "US and China extend trade truce by six months.",
+        "China bond yields hit record lows amid stagnation concerns.",
+        "ASML pushes back against proposed US chip export bill.",
+        "ASX climbed nearly 1% on Wednesday despite earlier US tech pullback."
+      ]
+    },
     {
       "date": "2026-12-23",
       "status": "published",

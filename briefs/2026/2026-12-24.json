@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-24",
+  "status": "published",
+  "published_at": "2026-12-24T08:20:25+11:00",
+  "session_covered": "US and European sessions of Wednesday 23 December",
+  "intro": "This brief covers the US and European sessions of Wednesday 23 December. Data sources diverge slightly for Brent crude (CNBC reports US$90.51/bbl, down 3.61%, while TradingView shows US$88.45/bbl, down 5.80%) and 62% Fe iron ore (TradingView CFR China is US$89.00/t, down 0.18%, versus TradingView SGX at US$88.00/t, down 0.40%).",
+  "scoreboard": [
+    {
+      "key": "sp500",
+      "name": "S&P 500",
+      "value": 7378.44,
+      "unit": "pts",
+      "change": 0.82,
+      "change_unit": "%"
+    },
+    {
+      "key": "nasdaq",
+      "name": "NASDAQ Composite",
+      "value": 25028.96,
+      "unit": "pts",
+      "change": 1.14,
+      "change_unit": "%"
+    },
+    {
+      "key": "dow",
+      "name": "Dow Jones Industrial Average",
+      "value": 50106.46,
+      "unit": "pts",
+      "change": 0.65,
+      "change_unit": "%"
+    },
+    {
+      "key": "vix",
+      "name": "VIX",
+      "value": 15.68,
+      "unit": "pts",
+      "change": -9.63,
+      "change_unit": "%"
+    },
+    {
+      "key": "us10y",
+      "name": "US 10-year Treasury yield",
+      "value": 5.02,
+      "unit": "%",
+      "change": 0.9,
+      "change_unit": "bp"
+    },
+    {
+      "key": "audusd",
+      "name": "AUD/USD",
+      "value": 0.6506,
+      "unit": "US$",
+      "change": 0.04,
+      "change_unit": "%"
+    },
+    {
+      "key": "brent",
+      "name": "Brent crude",
+      "value": 90.51,
+      "unit": "US$/bbl",
+      "change": -3.61,
+      "change_unit": "%"
+    },
+    {
+      "key": "gold",
+      "name": "Spot gold",
+      "value": 3621.09,
+      "unit": "US$/oz",
+      "change": 0.65,
+      "change_unit": "%"
+    },
+    {
+      "key": "iron_ore",
+      "name": "Iron ore (62% Fe, CFR China)",
+      "value": 89.0,
+      "unit": "US$/t",
+      "change": -0.18,
+      "change_unit": "%"
+    }
+  ],
+  "footnotes": [
+    "Brent crude: CNBC US$90.51/bbl (-3.61%) shown; TradingView US$88.45/bbl (-5.80%).",
+    "Iron ore (62% Fe, CFR China): TradingView US$89.00/t (-0.18%) shown; TradingView (SGX) US$88.00/t (-0.40%)."
+  ],
+  "setup": {
+    "spi_level": 9017.0,
+    "spi_change_pct": 0.75,
+    "implied_open": 9035.8,
+    "implied_open_points": 67.3,
+    "implied_open_pct": 0.75,
+    "prior_close": 8968.5,
+    "prior_close_change_pct": null,
+    "approximate": false,
+    "summary": "SPI 200 futures are at 9,017, up 0.75% (CNBC and TradingView agree). Applied to the prior ASX 200 cash close of 8,968.5, that implies an open near 9,035.8, up about 67.3 points (+0.75%)."
+  },
+  "local_events": [
+    "Japan: Bank of Japan Governor Ueda speaks at 12:05 AEDT"
+  ],
+  "what_moved": "US equities advanced in lighter holiday-week trading, lifted by gains in Nvidia and a late-session announcement that Washington and Beijing extended their trade truce by six months. The rally pushed the Dow Jones Industrial Average above 50,000, while European markets also gained and Brent crude fell 3.61% to US$90.51/bbl even as US core PCE inflation data showed price growth accelerating to a three-year high. All 11 S&P 500 sectors closed higher, led by Industrials (+1.28%) and Information Technology (+1.26%), while Energy (+0.13%) and Consumer Discretionary (+0.26%) lagged.",
+  "news": [
+    {
+      "headline": "Wall Street advances as Dow tops 50,000 on US-China truce.",
+      "summary": "The S&P 500 rose 0.82% to 7,378.44, the NASDAQ Composite gained 1.14% to 25,028.96, and the Dow added 0.65% to close above 50,000 at 50,106.46. Gains in Nvidia and late momentum from the US-China trade truce extension drove the advance amid lighter holiday volumes.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html"
+    },
+    {
+      "headline": "US core PCE inflation accelerates to three-year high.",
+      "summary": "The Federal Reserve's preferred inflation gauge showed core price pressures climbed to a three-year high in November. Prior to the release, economists polled by Dow Jones expected headline November PCE inflation to be flat month on month and up 3.7% year on year.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+    },
+    {
+      "headline": "US and China extend trade truce by six months.",
+      "summary": "Washington and Beijing agreed to extend their trade truce through July 10, easing near-term tariff risks for global equity markets. At the same time, President Donald Trump is weighing bipartisan legislation that would tighten export controls on advanced AI chips bound for China.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+    },
+    {
+      "headline": "China bond yields hit record lows amid stagnation concerns.",
+      "summary": "Weak household consumption and subdued corporate borrowing in China are pushing excess liquidity into government debt, driving yields to record lows. The trend is fuelling investor concerns that the world's second-largest economy could face a Japan-style period of prolonged stagnation.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
+    },
+    {
+      "headline": "ASML pushes back against proposed US chip export bill.",
+      "summary": "Dutch semiconductor equipment maker ASML plans to lobby against proposed US legislation targeting AI chip exports. The bill could restrict the company's ability to sell and service certain chipmaking machinery in China, posing a headwind for global semiconductor supply chains.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
+    },
+    {
+      "headline": "ASX climbed nearly 1% on Wednesday despite earlier US tech pullback.",
+      "summary": "Australian shares posted solid gains of almost 1% in the previous local session, shrugging off an earlier Wall Street retreat. Stronger Coles sales and an earlier lift in oil prices supported the local market.",
+      "source": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
+    }
+  ],
+  "coming_up": "Today's key regional macro event is a speech by Bank of Japan Governor Ueda at 12:05 AEDT on Thursday 24 December, with no major Australian economic releases scheduled. Overnight at 00:30 AEDT on Thursday 24 December, the US calendar featured the Core PCE Price Index m/m (forecast 0.2%) and Final GDP q/q (forecast 4.3%)."
+}
