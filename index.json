@@ -1,7 +1,12 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T08:20:25+11:00",
+  "updated_at": "2026-12-25T08:20:27+11:00",
   "briefs": [
+    {
+      "date": "2026-12-25",
+      "status": "closed",
+      "closed_reason": "Christmas Day"
+    },
     {
       "date": "2026-12-24",
       "status": "published",
