@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-29",
+  "status": "published",
+  "published_at": "2026-12-29T08:20:20+11:00",
+  "session_covered": "US and European sessions of Monday 28 December",
+  "intro": "This brief covers the US and European sessions of Monday 28 December. Scoreboard quotes for Brent crude and iron ore use TradingView pricing, with minor benchmark differences against CNBC and SGX feeds noted in the footnotes.",
+  "scoreboard": [
+    {
+      "key": "sp500",
+      "name": "S&P 500",
+      "value": 7418.97,
+      "unit": "pts",
+      "change": -0.16,
+      "change_unit": "%"
+    },
+    {
+      "key": "nasdaq",
+      "name": "NASDAQ Composite",
+      "value": 25090.63,
+      "unit": "pts",
+      "change": -0.38,
+      "change_unit": "%"
+    },
+    {
+      "key": "dow",
+      "name": "Dow Jones Industrial Average",
+      "value": 50481.92,
+      "unit": "pts",
+      "change": -0.11,
+      "change_unit": "%"
+    },
+    {
+      "key": "vix",
+      "name": "VIX",
+      "value": 15.43,
+      "unit": "pts",
+      "change": 4.12,
+      "change_unit": "%"
+    },
+    {
+      "key": "us10y",
+      "name": "US 10-year Treasury yield",
+      "value": 5.03,
+      "unit": "%",
+      "change": -0.4,
+      "change_unit": "bp"
+    },
+    {
+      "key": "audusd",
+      "name": "AUD/USD",
+      "value": 0.6511,
+      "unit": "US$",
+      "change": -0.18,
+      "change_unit": "%"
+    },
+    {
+      "key": "brent",
+      "name": "Brent crude",
+      "value": 87.99,
+      "unit": "US$/bbl",
+      "change": -0.26,
+      "change_unit": "%"
+    },
+    {
+      "key": "gold",
+      "name": "Spot gold",
+      "value": 3594.64,
+      "unit": "US$/oz",
+      "change": -1.15,
+      "change_unit": "%"
+    },
+    {
+      "key": "iron_ore",
+      "name": "Iron ore (62% Fe, CFR China)",
+      "value": 88.81,
+      "unit": "US$/t",
+      "change": -0.09,
+      "change_unit": "%"
+    }
+  ],
+  "footnotes": [
+    "Brent crude: TradingView US$87.99/bbl (-0.26%) shown; CNBC US$90.41/bbl (-0.43%).",
+    "Iron ore (62% Fe, CFR China): TradingView US$88.81/t (-0.09%) shown; TradingView (SGX) US$88.25/t (-0.06%)."
+  ],
+  "setup": {
+    "spi_level": 9021.0,
+    "spi_change_pct": 0.79,
+    "implied_open": 9098.2,
+    "implied_open_points": 71.3,
+    "implied_open_pct": 0.79,
+    "prior_close": 9026.9,
+    "prior_close_change_pct": null,
+    "approximate": false,
+    "summary": "SPI 200 futures are at 9,021, up 0.79% (CNBC and TradingView agree). Applied to the prior ASX 200 cash close of 9,026.9, that implies an open near 9,098.2, up about 71.3 points (+0.79%)."
+  },
+  "local_events": [
+    "No major scheduled Australian macro releases flagged on today's calendar."
+  ],
+  "what_moved": "US equities edged lower overnight (S&P 500 -0.16%, NASDAQ Composite -0.38%, Dow -0.11%) while European markets advanced (STOXX 600 +0.44%, DAX +0.57%). Sentiment was weighed down by US military strikes on Havana, Cuba, renewed presidential criticism of the Federal Reserve, and fresh trade tensions involving Canada tariffs and Chinese AI chip export controls, though oil eased late on hopes for US-Iran diplomacy. Among S&P 500 sectors, Energy (+0.35%), Consumer Staples (+0.31%), and Materials (+0.28%) led gains, while Communication Services (-0.87%), Consumer Discretionary (-0.42%), and Financials (-0.18%) lagged.",
+  "news": [
+    {
+      "headline": "Oil eases after brief spike on US strike in Cuba.",
+      "summary": "Crude prices briefly jumped after US warplanes bombed military facilities in Havana before turning lower as traders weighed prospects for a US-Iran diplomatic breakthrough alongside ongoing Middle East supply risks.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html"
+    },
+    {
+      "headline": "Markets brush off Trump's latest attacks on the Federal Reserve.",
+      "summary": "President Donald Trump labelled the Federal Reserve the nation's biggest enemy while calling for lower rates, though Wall Street has largely looked past the rhetoric given institutional limits on political interference in rate decisions.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598"
+    },
+    {
+      "headline": "Trump threatens 50% tariffs on Canadian autos from 1 January.",
+      "summary": "President Trump warned of a potential 50% tariff hike on Canadian vehicles and auto parts starting 1 January if bilateral trade negotiations fail to make progress.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html"
+    },
+    {
+      "headline": "Proposed China AI export curbs ripple across tech and materials.",
+      "summary": "Comments from President Trump on a bill restricting AI chip exports to China pressured optical networking shares while lifting rare-earth stocks on expectations of Chinese retaliation.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943"
+    },
+    {
+      "headline": "Natural gas tumbles as Cuba strike highlights Gulf export risks.",
+      "summary": "US natural gas prices fell on a mild weather outlook, even as military strikes on Cuba raised concerns that shipping disruptions past the island could trap Gulf Coast energy exports and create a domestic supply glut.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd"
+    },
+    {
+      "headline": "US home prices keep climbing despite higher mortgage rates.",
+      "summary": "US residential property prices continue to rise even as rising mortgage rates, weaker mortgage demand, and falling home sales weigh on housing market activity.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html"
+    },
+    {
+      "headline": "Inflation, rates, and Middle East shipping shocks shaped Australia's 2026 economy.",
+      "summary": "An end-of-year review highlights how persistent inflation pressures, interest rate shifts, AI disruption, and Middle East shipping bottlenecks affected the Australian economic outlook over 2026.",
+      "source": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-28/inflation-interest-rates-and-ai-generated-familiar-looking-force/107463410"
+    }
+  ],
+  "coming_up": "The next major scheduled macro release is the US FOMC Meeting Minutes on Thursday 31 December 2026 at 06:00 AEDT. Markets are also monitoring the 1 January deadline flagged by the White House for potential 50% tariffs on Canadian vehicles and auto parts."
+}

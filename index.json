@@ -1,7 +1,34 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T07:15:05+11:00",
+  "updated_at": "2026-12-29T08:20:20+11:00",
   "briefs": [
+    {
+      "date": "2026-12-29",
+      "status": "published",
+      "published_at": "2026-12-29T08:20:20+11:00",
+      "implied_open_pct": 0.79,
+      "implied_open_points": 71.3,
+      "scoreboard": {
+        "sp500": 7418.97,
+        "nasdaq": 25090.63,
+        "dow": 50481.92,
+        "vix": 15.43,
+        "us10y": 5.03,
+        "audusd": 0.6511,
+        "brent": 87.99,
+        "gold": 3594.64,
+        "iron_ore": 88.81
+      },
+      "headlines": [
+        "Oil eases after brief spike on US strike in Cuba.",
+        "Markets brush off Trump's latest attacks on the Federal Reserve.",
+        "Trump threatens 50% tariffs on Canadian autos from 1 January.",
+        "Proposed China AI export curbs ripple across tech and materials.",
+        "Natural gas tumbles as Cuba strike highlights Gulf export risks.",
+        "US home prices keep climbing despite higher mortgage rates.",
+        "Inflation, rates, and Middle East shipping shocks shaped Australia's 2026 economy."
+      ]
+    },
     {
       "date": "2026-12-28",
       "status": "closed",
