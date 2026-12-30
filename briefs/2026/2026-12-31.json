@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-31",
+  "status": "published",
+  "published_at": "2026-12-31T08:20:29+11:00",
+  "session_covered": "US and European sessions of Wednesday 30 December",
+  "intro": "This brief covers the US and European sessions of Wednesday 30 December ahead of the ASX open on Thursday 31 December 2026. Note that commodity feeds diverge overnight, with TradingView quoting Brent crude at US$84.32/bbl (-3.28%) versus CNBC at US$87.08/bbl (-2.56%), and TradingView quoting iron ore at US$88.50/t (-0.23%) versus SGX futures on TradingView at US$83.55/t (-5.16%).",
+  "scoreboard": [
+    {
+      "key": "sp500",
+      "name": "S&P 500",
+      "value": 7331.44,
+      "unit": "pts",
+      "change": -0.84,
+      "change_unit": "%"
+    },
+    {
+      "key": "nasdaq",
+      "name": "NASDAQ Composite",
+      "value": 24729.82,
+      "unit": "pts",
+      "change": -0.83,
+      "change_unit": "%"
+    },
+    {
+      "key": "dow",
+      "name": "Dow Jones Industrial Average",
+      "value": 49962.51,
+      "unit": "pts",
+      "change": -0.98,
+      "change_unit": "%"
+    },
+    {
+      "key": "vix",
+      "name": "VIX",
+      "value": 16.81,
+      "unit": "pts",
+      "change": 8.03,
+      "change_unit": "%"
+    },
+    {
+      "key": "us10y",
+      "name": "US 10-year Treasury yield",
+      "value": 5.07,
+      "unit": "%",
+      "change": 0.6,
+      "change_unit": "bp"
+    },
+    {
+      "key": "audusd",
+      "name": "AUD/USD",
+      "value": 0.647,
+      "unit": "US$",
+      "change": -0.34,
+      "change_unit": "%"
+    },
+    {
+      "key": "brent",
+      "name": "Brent crude",
+      "value": 84.32,
+      "unit": "US$/bbl",
+      "change": -3.28,
+      "change_unit": "%"
+    },
+    {
+      "key": "gold",
+      "name": "Spot gold",
+      "value": 3521.77,
+      "unit": "US$/oz",
+      "change": -0.59,
+      "change_unit": "%"
+    },
+    {
+      "key": "iron_ore",
+      "name": "Iron ore (62% Fe, CFR China)",
+      "value": 88.5,
+      "unit": "US$/t",
+      "change": -0.23,
+      "change_unit": "%"
+    }
+  ],
+  "footnotes": [
+    "Brent crude: TradingView US$84.32/bbl (-3.28%) shown; CNBC quoted US$87.08/bbl (-2.56%).",
+    "Iron ore (62% Fe, CFR China): TradingView US$88.50/t (-0.23%) shown; TradingView (SGX) quoted US$83.55/t (-5.16%)."
+  ],
+  "setup": {
+    "spi_level": 9002.0,
+    "spi_change_pct": -0.64,
+    "implied_open": 9017.7,
+    "implied_open_points": -58.1,
+    "implied_open_pct": -0.64,
+    "prior_close": 9075.8,
+    "prior_close_change_pct": null,
+    "approximate": false,
+    "summary": "SPI 200 futures are at 9,002, down 0.64% (CNBC and TradingView agree). Applied to the prior ASX 200 cash close of 9,075.8, that implies an open near 9,017.7, down about 58.1 points (-0.64%)."
+  },
+  "local_events": [
+    "No major scheduled Australian macro releases flagged on today's calendar."
+  ],
+  "what_moved": "US equities retreated across the board after minutes from the Federal Reserve's December meeting signalled officials are prepared to deliver further interest rate hikes—and potentially larger moves—while the 10-year Treasury yield held above 5% at 5.07%. Brent crude also slid 3.28% to US$84.32/bbl and the VIX rose 8.03% to 16.81, even as European benchmarks edged modestly higher. All 11 S&P 500 sectors closed in the red, led defensively by Health Care (-0.56%), Consumer Discretionary (-0.62%), and Information Technology (-0.63%), while Materials (-1.7%), Utilities (-1.35%), and Communication Services (-1.31%) lagged.",
+  "news": [
+    {
+      "headline": "Fed minutes point to further rate hikes ahead.",
+      "summary": "Minutes from the Federal Reserve's 8-9 December meeting showed officials see additional rate increases ahead, with some policymakers open to larger moves. The hawkish tone kept pressure on US equities and long-dated yields.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+    },
+    {
+      "headline": "US 10-year Treasury yield nears highest year-end close since 2001.",
+      "summary": "Following an extended stretch of rising long-term yields this month, the benchmark 10-year US Treasury yield is tracking to finish the year above 5% for the first time in 25 years. Higher risk-free rates continue to weigh on equity valuations and rate-sensitive sectors.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4"
+    },
+    {
+      "headline": "US ramps up pressure on Cuba via Venezuelan oil blockade.",
+      "summary": "President Donald Trump is using a de facto oil blockade tied to Venezuela alongside a recent US strike on a Havana naval shipyard to pressure the Cuban government. While he did not rule out further military action, Trump said he sees no immediate strategic need to force regime change.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html"
+    },
+    {
+      "headline": "Ongoing war deepens Iran's winter energy and economic crisis.",
+      "summary": "Rolling shutdowns and closures of public institutions are paralysing Iran's economy as the ongoing conflict exacerbates severe energy shortages. Sustained regional instability remains a key watchpoint for global energy markets.",
+      "source": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-31/iran-war-energy-crisis-economy-rolling-shutdowns-universities/107532884"
+    },
+    {
+      "headline": "US restaurant bankruptcies hit record high in 2026.",
+      "summary": "At least 790 restaurant bankruptcy filings were recorded in 2026 according to BankruptcyData, setting an all-time high. The surge highlights persistent cost and consumer spending pressures across discretionary services.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html"
+    },
+    {
+      "headline": "Oracle lines up to US$15.7 billion from Broadcom for OpenAI chips.",
+      "summary": "Oracle could purchase custom processors financed through Broadcom and lease them to OpenAI, according to The Information. The arrangement could diversify OpenAI's inference supply away from Nvidia.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+    },
+    {
+      "headline": "NRG Energy signs US$3.2 billion Texas power deal for AI hyperscaler.",
+      "summary": "NRG Energy agreed to a 15-year contract to build a new Texas plant supplying roughly 1 gigawatt of electricity to a cloud and AI hyperscaler. The agreement underscores sustained capital expenditure on grid infrastructure to support data centre growth.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/nrg-energy-to-build-3point2-billion-texas-plant-under-15-year-ai-hyperscaler-deal.html"
+    }
+  ],
+  "coming_up": "The FOMC Meeting Minutes scheduled for Thursday 31 December 2026 at 06:00 AEDT have already been released during the US session. No further high-impact macro data releases are listed on the immediate calendar ahead."
+}

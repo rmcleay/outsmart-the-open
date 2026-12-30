@@ -1,7 +1,34 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T08:20:23+11:00",
+  "updated_at": "2026-12-31T08:20:29+11:00",
   "briefs": [
+    {
+      "date": "2026-12-31",
+      "status": "published",
+      "published_at": "2026-12-31T08:20:29+11:00",
+      "implied_open_pct": -0.64,
+      "implied_open_points": -58.1,
+      "scoreboard": {
+        "sp500": 7331.44,
+        "nasdaq": 24729.82,
+        "dow": 49962.51,
+        "vix": 16.81,
+        "us10y": 5.07,
+        "audusd": 0.647,
+        "brent": 84.32,
+        "gold": 3521.77,
+        "iron_ore": 88.5
+      },
+      "headlines": [
+        "Fed minutes point to further rate hikes ahead.",
+        "US 10-year Treasury yield nears highest year-end close since 2001.",
+        "US ramps up pressure on Cuba via Venezuelan oil blockade.",
+        "Ongoing war deepens Iran's winter energy and economic crisis.",
+        "US restaurant bankruptcies hit record high in 2026.",
+        "Oracle lines up to US$15.7 billion from Broadcom for OpenAI chips.",
+        "NRG Energy signs US$3.2 billion Texas power deal for AI hyperscaler."
+      ]
+    },
     {
       "date": "2026-12-30",
       "status": "published",
